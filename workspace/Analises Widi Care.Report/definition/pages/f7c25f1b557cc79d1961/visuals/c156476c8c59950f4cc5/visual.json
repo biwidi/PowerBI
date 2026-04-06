@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "c156476c8c59950f4cc5",
+  "position": {
+    "x": 448.07876384520716,
+    "y": 152.34677970737044,
+    "z": 10000,
+    "height": 358.46301107616574,
+    "width": 553.37727334883084,
+    "tabOrder": 12017
+  },
+  "visualGroup": {
+    "displayName": "Segmentacoes Tabela",
+    "groupMode": "ScaleMode",
+    "objects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "isHidden": true
+}

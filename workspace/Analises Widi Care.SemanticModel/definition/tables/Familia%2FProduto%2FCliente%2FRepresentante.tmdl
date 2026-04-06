@@ -1,0 +1,58 @@
+table Familia/Produto/Cliente/Representante
+	isHidden
+	lineageTag: 9eae0a84-4819-4415-9954-6d98c80e5449
+
+	column Familia/Produto/Cliente/Representante
+		isHidden
+		lineageTag: c2aa2119-96b6-40b7-919e-1f5366b2192f
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Familia/Produto/Cliente/Representante Pedido'
+
+		relatedColumnDetails
+			groupByColumn: 'Familia/Produto/Cliente/Representante Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Familia/Produto/Cliente/Representante Campos'
+		isHidden
+		lineageTag: 89ed1f84-6ee0-45ba-a70a-eebe1b353ad3
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Familia/Produto/Cliente/Representante Pedido'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Familia/Produto/Cliente/Representante Pedido'
+		isHidden
+		formatString: 0
+		lineageTag: 9c7b85fe-019c-485b-9fd0-53b35d162a32
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Familia/Produto/Cliente/Representante = calculated
+		mode: import
+		source =
+				{
+				    ("Filial", NAMEOF('dFiliais'[Filial]), 0),
+				    ("Cliente", NAMEOF('dClientes'[Cliente]), 1),
+				    ("Representante", NAMEOF('dRepresentantes'[Vendedor]), 2),
+				    ("Família", NAMEOF('dFamilia'[Família]), 3),
+				    ("Produto", NAMEOF('dProdutos'[Produto]), 4),
+				    ("Rede", NAMEOF('dClientes'[Rede]), 5),
+				    ("Canal", NAMEOF('dCanal_ok'[a1_xdescca]), 6),
+				    ("CNPJ", NAMEOF('dClientes'[Descrição]), 7),
+				    ("UF Representante", NAMEOF('dRepresentantes'[Estado]), 8)
+				
+				}
+
+	annotation PBI_Id = 9faab6b2256b434682f5ced2a46ad666
+

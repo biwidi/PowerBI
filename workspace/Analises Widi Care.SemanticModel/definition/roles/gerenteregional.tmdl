@@ -1,0 +1,7 @@
+role gerenteregional
+	modelPermission: read
+
+	tablePermission dRepresentantes = USERPRINCIPALNAME() = [gerente regional]
+
+	annotation PBI_Id = f86d73a41c254be39edb6e45266baeb3
+

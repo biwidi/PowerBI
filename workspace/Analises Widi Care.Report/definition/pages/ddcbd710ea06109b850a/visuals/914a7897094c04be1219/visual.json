@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "914a7897094c04be1219",
+  "position": {
+    "x": 64.431460674157307,
+    "y": 73.635955056179782,
+    "z": 7500,
+    "height": 110.45393258426965,
+    "width": 1208.8569288389513,
+    "tabOrder": 10001
+  },
+  "visualGroup": {
+    "displayName": "Filtro Botoes",
+    "groupMode": "ScaleMode"
+  }
+}

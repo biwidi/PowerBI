@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "5ff3dbd305cf172ddab7",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 6000,
+    "height": 720.7759526740939,
+    "width": 302.57830095192338,
+    "tabOrder": 7000
+  },
+  "visualGroup": {
+    "displayName": "Menu Filtros",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

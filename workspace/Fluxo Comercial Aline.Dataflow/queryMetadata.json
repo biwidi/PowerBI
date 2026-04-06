@@ -1,0 +1,11 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Fluxo Comercial Aline",
+  "queryGroups": [],
+  "documentLocale": "pt-BR",
+  "queriesMetadata": {},
+  "connections": []
+}

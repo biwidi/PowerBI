@@ -1,0 +1,37 @@
+table dImagensFamilia
+	lineageTag: 5cf9e382-d06c-47a2-b0b0-8d99d4f84183
+
+	column LINHA
+		dataType: string
+		isHidden
+		lineageTag: b335672b-92f3-46bc-80b6-7b3b9bdbbfe2
+		summarizeBy: none
+		sourceColumn: LINHA
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Link
+		dataType: string
+		lineageTag: a4227acc-276e-454a-8240-7b6acc72249d
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: Link
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dImagensFamilia = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("tZXfbtowFMZfxULqXY1DYK26OxMMuIQY2UnXqasqA2lJl39K4lbr3bSLadd9JF5sTigh0q4IGlIkIke/7+Q75zu5u+tce0PcOe9siiLNPyP0GqyDlcz87iqJussMvaZwlcSFHxdIpWEi1zkyDdNAxidkB/FGwmu1lNDspvFT5/58hwMux46g29/bX+xo9AAZV8imzhTDkgV3LAuzpkR5fDS5X5Kf1bIsu/zBXo1cTL+6bI6dSUsrwpJZ00bEZbdg4XE61oU7LjnFhApWo20qGJhjjm+o3cKCBrckwZpUC1h4SGxC+fFsExk9FCWr76o8jvSVQfms8kKuD9ZgPsEOYNRu4/PFR+kVBGrIoWqP32AB5tufE+24OKGJeWMqbEY5AwvCx4S6J01yRYJ7Ui0giEvA9t0mrFXJF+iLfhTucij8wj+z+mdX/dBPcvjSr1WY1sVVGAEnYoJbzGPlj/Aj6JYSeFSoMIGDWoE6Y0+UfLNrHM3uIaOPaPyocplAExqHWRFAeLp2sGAjwplo0Vcd+cGurzBN1n6W5DI/hH77hzNbq4wIsHQMMAdTNi//81YOXXxsxIXWCaUlXwKZ4TcV1oJD7ExZpcZsPanEOX6mKpkgekrzzcOjCsM8ePMfZBxEjRVcLTMw0013qXPSi2x+FMnMz2QRxDWduA6daWp1M96+87ln431ITlmfjeDt2i6m1Gm1Oi9RrlI/g/kmiP2GMYJ5oHf8gFaO5ImCvcNszhlnlnXKKovkU7A6rJpvyjDMS8ZBte/bIUPGGyYO3dt9myxmMcdz2xe7SvSJKppfzH/Ds+BsTIX+rDjYBv8lQHq/C53OnWpvNqne7/4v", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [LINHA = _t, Link = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"LINHA", type text}, {"Link", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

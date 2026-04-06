@@ -1,0 +1,66 @@
+table dProdutos
+	lineageTag: d9eaa828-c941-4f3a-9c8d-d6368489aa16
+
+	column 'Código Produto'
+		dataType: string
+		lineageTag: bd6775bf-c18f-4d41-bc5b-1292acd40d96
+		summarizeBy: none
+		sourceColumn: Código Produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Produto
+		dataType: string
+		lineageTag: eb8e1595-4cc3-48a4-9767-f1bb8ded81d3
+		summarizeBy: none
+		sourceColumn: Produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column b1_codbar
+		dataType: string
+		lineageTag: a36d4688-c541-480c-ae89-ae0f6fd2ab73
+		summarizeBy: none
+		sourceColumn: b1_codbar
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'dFamilia.Família'
+		dataType: string
+		lineageTag: 0777ea91-e6ce-4852-bb0d-5341dbfa8e03
+		summarizeBy: none
+		sourceColumn: dFamilia.Família
+
+		annotation SummarizationSetBy = Automatic
+
+	column b1_xcodfam
+		dataType: string
+		lineageTag: c4c38dad-bca0-479b-b1a3-dfd8e01b74ab
+		summarizeBy: none
+		sourceColumn: b1_xcodfam
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dProdutos = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    wididata_d_produtos = Fonte{[Schema="wididata",Item="d_produtos"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(wididata_d_produtos,{{"b1_cod", type text}}),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Tipo Alterado", each ([b1_cod] <> "INUT")  ),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Linhas Filtradas", {"b1_cod"}),
+				    #"Outras Colunas Removidas" = Table.SelectColumns(#"Duplicatas Removidas",{"b1_cod", "b1_desc", "b1_codbar", "b1_xcodfam"}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Outras Colunas Removidas",{{"b1_cod", "Código Produto"}, {"b1_desc", "Produto"}}),
+				    #"Colocar Cada Palavra Em Maiúscula" = Table.TransformColumns(#"Colunas Renomeadas",{{"Produto", Text.Proper, type text}}),
+				    #"Consultas Mescladas" = Table.NestedJoin(#"Colocar Cada Palavra Em Maiúscula", {"Código Produto"}, dFamilia, {"Código Família"}, "dFamilia", JoinKind.LeftOuter),
+				    #"dFamilia Expandido" = Table.ExpandTableColumn(#"Consultas Mescladas", "dFamilia", {"Família"}, {"dFamilia.Família"}),
+				    #"Valor Substituído" = Table.ReplaceValue(#"dFamilia Expandido",null,"SEM CLASSIFICAÇÃO DE FAMILIA CADASTRADA",Replacer.ReplaceValue,{"dFamilia.Família"})
+				in
+				    #"Valor Substituído"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

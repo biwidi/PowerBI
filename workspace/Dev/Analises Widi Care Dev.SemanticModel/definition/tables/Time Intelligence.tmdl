@@ -1,0 +1,60 @@
+table 'Time Intelligence'
+	lineageTag: e1810619-0b08-401a-a912-db427bb9b355
+
+	calculationGroup
+
+		calculationItem ALL = SELECTEDMEASURE()
+
+		calculationItem MTD = CALCULATE(SELECTEDMEASURE(), DATESMTD('dCalendario'[Date]))
+
+		calculationItem QTD = CALCULATE( SELECTEDMEASURE() , DATESQTD(dCalendario[Date] ))
+
+		calculationItem YTD = CALCULATE( SELECTEDMEASURE() , DATESYTD(dCalendario[Date]))
+
+		calculationItem PY = CALCULATE( SELECTEDMEASURE(), SAMEPERIODLASTYEAR( dCalendario[Date] ) )
+
+		calculationItem 'PY MTD' = CALCULATE(SELECTEDMEASURE(), DATESMTD(SAMEPERIODLASTYEAR(dCalendario[Date])))
+
+		calculationItem 'PY QTD' = ```
+				CALCULATE(SELECTEDMEASURE(), DATESQTD(SAMEPERIODLASTYEAR(dCalendario[Date])))
+				
+				```
+
+		calculationItem 'PY YTD' = ```
+				CALCULATE(SELECTEDMEASURE(), DATESYTD(SAMEPERIODLASTYEAR(dCalendario[Date])))
+				
+				```
+
+		calculationItem YOY = ```
+				SELECTEDMEASURE() - CALCULATE(SELECTEDMEASURE(), SAMEPERIODLASTYEAR(dCalendario[Date]))
+				
+				```
+
+		calculationItem YOY% = ```
+				DIVIDE(
+				    SELECTEDMEASURE() - CALCULATE(SELECTEDMEASURE(), SAMEPERIODLASTYEAR(dCalendario[Date])),
+				    CALCULATE(SELECTEDMEASURE(), SAMEPERIODLASTYEAR(dCalendario[Date]))
+				)
+				
+				```
+
+			formatStringDefinition = "#,##0.00%"
+
+	column Current
+		dataType: string
+		lineageTag: 14ae5926-e592-42e0-baad-796487db0ad3
+		summarizeBy: none
+		sourceColumn: Name
+		sortByColumn: Ordinal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordinal
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c8ccfb6-046f-40fc-a801-77348916d597
+		summarizeBy: sum
+		sourceColumn: Ordinal
+
+		annotation SummarizationSetBy = Automatic
+

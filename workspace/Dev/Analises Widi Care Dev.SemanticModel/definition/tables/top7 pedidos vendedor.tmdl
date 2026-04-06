@@ -1,0 +1,90 @@
+table 'top7 pedidos vendedor'
+	lineageTag: b87676ca-a159-4064-8876-b68977d02c66
+
+	column codigo
+		lineageTag: cc8b8898-27af-406d-a04e-78e30e6f57d9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: dRepresentantes[codigo]
+
+		annotation SummarizationSetBy = Automatic
+
+	column razao
+		lineageTag: 7dd66852-2651-44f1-804d-cc98a4263ae5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: dRepresentantes[razao]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Munincipio
+		lineageTag: 8b5144b3-b38b-4605-8201-17e4a7249e57
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: dRepresentantes[Munincipio]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Estado
+		lineageTag: c49444a6-97d0-4aa1-afb7-63bd2a616cf0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: dRepresentantes[Estado]
+
+		annotation SummarizationSetBy = Automatic
+
+	column a3_msblql
+		formatString: 0
+		lineageTag: 1a6c3846-8535-4606-85d6-0bb64ac36a2f
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: dRepresentantes[a3_msblql]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vendedor
+		lineageTag: 10c5bd1e-8df9-450c-a575-6fdc4f40e1bb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: dRepresentantes[Vendedor]
+
+		annotation SummarizationSetBy = Automatic
+
+	column @Faturamento
+		lineageTag: c15de917-a6a7-42d3-bdab-69affb5f123b
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [@Faturamento]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column email
+		lineageTag: e1676c5b-bd44-4ee2-9096-6bcf1684678f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: dRepresentantes[email]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'top7 pedidos vendedor' = calculated
+		mode: import
+		source = ```
+				
+					TOPN (
+						7,
+						ADDCOLUMNS ( dRepresentantes,
+				
+							"@Faturamento", [Total Pedidos_old]
+				            
+						),
+						[@Faturamento],
+				    
+						DESC
+					)
+							
+				```
+
+	annotation PBI_Id = d190c1aad0004a0c89305d5808951022
+

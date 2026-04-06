@@ -1,0 +1,246 @@
+table dCalendario
+	lineageTag: 7904aea3-955a-473e-99d9-54113b7b6439
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: fb832bb8-0eeb-4d5b-88ea-b9ac8e35c4c5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column Ano
+		lineageTag: c6765a56-1e5b-4042-a2fd-235bea35082f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ano]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ano num'
+		formatString: 0
+		lineageTag: 11bebd1e-d0eb-4003-a923-91ad3671f5b1
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Ano num]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mês
+		lineageTag: a93be345-189d-4960-af5a-6a4ef12ca87a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mês]
+		sortByColumn: 'Mes Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês - Completo'
+		lineageTag: 3b205d54-18f6-460e-ab9c-8c7eb963898d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mês - Completo]
+		sortByColumn: 'Mes Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mes Num'
+		formatString: 0
+		lineageTag: 299e8566-136c-46cd-afc0-f03c7f55d7ac
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Mes Num]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ano/Mes
+		lineageTag: 736d7a7a-dea8-45d0-9e4a-c215f05490f9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ano/Mes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dia da Semana'
+		lineageTag: 0c79de96-f559-4c79-871c-2dcf78becfdf
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Dia da Semana]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bimestre
+		lineageTag: 18279611-1a5e-4c73-bbfc-6f1276be51e7
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Bimestre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dia da Semana Abv.'
+		lineageTag: 039a0370-1037-4ec4-b116-da28fdea417b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Dia da Semana Abv.]
+		sortByColumn: 'Dia Semana N'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dia Semana N'
+		formatString: 0
+		lineageTag: 926dc939-43e7-47d5-b1a5-03709b43a833
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Dia Semana N]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semana do ano'
+		formatString: 0
+		lineageTag: 450557d2-c830-4962-9ebd-9debeaf6ad4c
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Semana do ano]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Dia
+		dataType: int64
+		formatString: 0
+		lineageTag: e37627d1-098c-4dba-868d-d96ba972c7f1
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Dia]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month of Quarter'
+		formatString: 0
+		lineageTag: 957b4b40-cdb5-4bf8-b957-9e99304ecb66
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Month of Quarter]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Week of Month'
+		lineageTag: 588d91ea-4ef2-4e4f-ac54-b66ffbe5a2e9
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Week of Month]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Dia da Semana inicial'
+		lineageTag: c1b027cf-f2ae-49e6-ac0c-b552c9ad5a5b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Dia da Semana inicial]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Week Number'
+		formatString: 0
+		lineageTag: e0dd1a0c-327e-44ad-9e83-6eb368dad175
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Day of Week Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Week Number 2'
+		formatString: 0
+		lineageTag: e3eaa6a9-b20b-4d03-aee1-a99b8a5e2bea
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Day of Week Number 2]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quarter Number'
+		formatString: 0
+		lineageTag: 1b85b5c0-c3c5-401b-9785-93c8f2d31c9a
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Quarter Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês Atual' =
+			
+			VAR _mesAtual = MONTH(TODAY())
+			VAR _anoAtual = YEAR(TODAY())
+			
+			RETURN
+			IF(
+			    YEAR(dCalendario[Date]) = _anoAtual && MONTH(dCalendario[Date] ) = _mesAtual,
+			    "Sim",
+			    "Não")
+		lineageTag: 399aefeb-4e70-4613-82f2-fd22eca85416
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dCalendario = calculated
+		mode: import
+		source = ```
+				
+				VAR MinData = MIN(fVendas[f2_emissao])
+				VAR MaxData = EDATE(MAX(fVendas[f2_emissao]),12)
+				
+				RETURN
+				ADDCOLUMNS (
+				    CALENDAR (MinData,MaxData ),
+				    "Dia", FORMAT ( [Date], "d" ),
+				    "Ano", FORMAT ( [Date], "yyyy" ),
+				    "Ano num", YEAR ( [Date] ),
+				    "Mês", FORMAT ( [Date], "mmm" ),
+				    "Mês - Completo",FORMAT ( [Date], "MMMM" ),
+				    "Mes Num", MONTH ( [Date] ),
+				    "Ano/Mes", FORMAT([Date], "YYYYMM"),
+				    "Dia da Semana", FORMAT ( [Date], "dddd" ),
+				    "Dia da Semana Abv.", FORMAT ( [Date], "ddd" ),
+				    "Dia da Semana inicial", UPPER( LEFT(FORMAT([Date], "dddd"), 1) ),
+				    
+				    "Dia Semana N", WEEKDAY( [Date], 1 ),
+				    "Day of Week Number", WEEKDAY( [Date], 3 ),
+				    "Day of Week Number 2", IF(
+				        WEEKDAY( [Date], 3 )+1 = 7, 0,WEEKDAY( [Date], 3 )+1
+				        ),
+				
+				    "Semana do ano", WEEKNUM( [Date])-1,
+				    "Week of Month", WEEKNUM( [Date] ) - WEEKNUM( DATE( YEAR( [Date] ), MONTH( [Date] ), 1 ) ) +1,
+				    
+				    "Quarter Number", QUARTER( [Date]),
+				    "Month of Quarter", MONTH([Date])  - (QUARTER([Date]) -1 ) * 3,
+				    "Bimestre",
+				        SWITCH (
+				            TRUE (),
+				            MONTH ( [Date] ) >= 1
+				                && MONTH ( [Date] ) <= 2, "1º Bimestre",
+				            MONTH ( [Date] ) >= 3
+				                && MONTH ( [Date] ) <= 4, "2º Bimestre",
+				            MONTH ( [Date] ) >= 5
+				                && MONTH ( [Date] ) <= 6, "3º Bimestre",
+				            MONTH ( [Date] ) >= 7
+				                && MONTH ( [Date] ) <= 8, "4º Bimestre",
+				            MONTH ( [Date] ) >= 9
+				                && MONTH ( [Date] ) <= 10, "5º Bimestre",
+				            MONTH ( [Date] ) >= 11
+				                && MONTH ( [Date] ) <= 12, "6º Bimestre"
+				        )
+				)
+				
+				```
+
+	annotation PBI_Id = 0a798e9bd7404ed9aa581bcf83e94187
+

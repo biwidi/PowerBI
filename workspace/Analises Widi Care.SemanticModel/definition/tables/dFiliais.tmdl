@@ -1,0 +1,68 @@
+table dFiliais
+	lineageTag: 7e8e68df-0f81-4a44-a382-dd7aab22b4ff
+
+	column 'Código Filial'
+		dataType: string
+		isHidden
+		lineageTag: 9a6942dc-1007-4147-a264-e2bbc68ce653
+		summarizeBy: none
+		sourceColumn: Código Filial
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Filial
+		dataType: string
+		lineageTag: 3117c0cf-13d1-413e-9e33-3b0eef7bd64b
+		summarizeBy: none
+		sourceColumn: Filial
+
+		annotation SummarizationSetBy = Automatic
+
+	column CNPJ
+		dataType: string
+		isHidden
+		lineageTag: 34cf14db-bdd9-4179-acbc-3e812b39609e
+		summarizeBy: none
+		sourceColumn: CNPJ
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Estado
+		dataType: string
+		lineageTag: 6dee6fbc-3ce7-41cf-9988-b3761b7cf63d
+		summarizeBy: none
+		sourceColumn: Estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cidade
+		dataType: string
+		isHidden
+		lineageTag: 736c819c-0468-46ab-90f1-d957628a4d95
+		summarizeBy: none
+		sourceColumn: Cidade
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dFiliais = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    wididata_f_faturamento_completo_tot = Fonte{[Schema="wididata",Item="dfilial"]}[Data],
+				    #"Outras Colunas Removidas" = Table.SelectColumns(wididata_f_faturamento_completo_tot,{"code", "description", "state", "cgc", "city"}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Outras Colunas Removidas",{{"code", "Código Filial"}, {"description", "Filial"}, {"state", "Estado"}, {"cgc", "CNPJ"}, {"city", "Cidade"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

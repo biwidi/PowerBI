@@ -1,0 +1,39 @@
+table fUltimaAtualizaçãoBanco
+	isHidden
+	lineageTag: 47e6da7b-1868-4f7d-953c-f424480d8b68
+
+	column 'Atualizado em'
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: d6928686-4497-446d-ab56-532eba7dbfec
+		summarizeBy: none
+		sourceColumn: Atualizado em
+
+		variation Variation
+			isDefault
+			relationship: 446867db-2437-4866-b584-ab7d9515d1a2
+			defaultHierarchy: LocalDateTable_76c466af-0cdf-478c-ae56-02c51d4153a7.'Hierarquia de datas'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fUltimaAtualizaçãoBanco = m
+		mode: import
+		queryGroup: 'Funções e Tabelas de Apoio'
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WCkvMyS9Sio0FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Data = _t]),
+				    #"Personalização Adicionada" = Table.AddColumn(Fonte, "Atualizado em", each DateTime.LocalNow()),
+				    #"Tipo Alterado1" = Table.TransformColumns(#"Personalização Adicionada", {{"Atualizado em", each DateTimeZone.RemoveZone(DateTimeZone.SwitchZone(DateTimeZone.From(_), -3)), type datetime}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado1",{"Data"})
+				in
+				    #"Colunas Removidas"
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,643 @@
+table Dates
+	lineageTag: 027ff3c7-2a66-4935-99a0-99195d5f818f
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a0e87025-f69b-452d-943d-96cbc5efdd87
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: c09715b6-d2ec-44bc-bab1-d6d3c910d312
+			defaultHierarchy: LocalDateTable_8b5bb8ea-7edf-4637-8a16-29becff0112f.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: d6b4a8f9-2251-4760-9089-f565e99c27e8
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column CurrYearOffset
+		dataType: int64
+		formatString: 0
+		lineageTag: 322d696d-db8f-46b4-be4d-ba75108478e3
+		summarizeBy: sum
+		sourceColumn: CurrYearOffset
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearCompleted
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 130a23d1-5e55-4e1d-9726-404c9fe42737
+		summarizeBy: none
+		sourceColumn: YearCompleted
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quarter Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: eae24489-a293-48cb-8ea8-6215b016e3f8
+		summarizeBy: sum
+		sourceColumn: Quarter Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: 9d6a2ac1-f328-4075-877f-7eff41d91b83
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start of Quarter'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a854dd7d-b178-455c-8aa8-578972f240bd
+		summarizeBy: none
+		sourceColumn: Start of Quarter
+
+		variation Variation
+			isDefault
+			relationship: dee6de8c-b6de-4414-b227-4a6ab5ecd20c
+			defaultHierarchy: LocalDateTable_893a02a3-5a7b-4724-9c6f-c32167014429.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'End of Quarter'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 1b7b8b8f-a6ed-4b7a-b665-0dd006af86ed
+		summarizeBy: none
+		sourceColumn: End of Quarter
+
+		variation Variation
+			isDefault
+			relationship: c1e826ed-a410-4703-ade3-dc30c980e81c
+			defaultHierarchy: LocalDateTable_359885c0-6c8b-4c1c-a607-677831d4198b.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Quarter & Year'
+		dataType: string
+		lineageTag: 43b7ec28-5bf6-4d82-9fd2-36b0e87de8ca
+		summarizeBy: none
+		sourceColumn: Quarter & Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuarternYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a3e083a-3dac-4aef-bbc2-021f03ea91da
+		summarizeBy: sum
+		sourceColumn: QuarternYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column CurrQuarterOffset
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a789b83-0404-4924-a5de-26a88ab565ba
+		summarizeBy: sum
+		sourceColumn: CurrQuarterOffset
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuarterCompleted
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 85d8aade-e703-421b-8392-b31bf2d3a059
+		summarizeBy: none
+		sourceColumn: QuarterCompleted
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: e3aca211-4f71-4f38-8d3e-1353440d93f3
+		summarizeBy: sum
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start of Month'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: de5dd98a-c933-4e62-a993-bb9d679d9b65
+		summarizeBy: none
+		sourceColumn: Start of Month
+
+		variation Variation
+			isDefault
+			relationship: 3cd98e3a-b7fb-4fae-aaed-2d51b63883d3
+			defaultHierarchy: LocalDateTable_17139e60-cf6e-43a2-90b1-b602b4bfe00f.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'End of Month'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: aa6934af-7427-44e1-beb4-44a320782f30
+		summarizeBy: none
+		sourceColumn: End of Month
+
+		variation Variation
+			isDefault
+			relationship: 0105c8e8-9521-473e-b411-377c1f303da6
+			defaultHierarchy: LocalDateTable_de01ce9c-c8b0-4615-844d-43ec02cd769c.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Month & Year'
+		dataType: string
+		lineageTag: 6b207492-5938-49dc-8f04-abc89b8941bc
+		summarizeBy: none
+		sourceColumn: Month & Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthnYear
+		dataType: int64
+		formatString: 0
+		lineageTag: c1ef25fc-927e-41c9-b12e-817fbf7a8776
+		summarizeBy: sum
+		sourceColumn: MonthnYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column CurrMonthOffset
+		dataType: int64
+		formatString: 0
+		lineageTag: a3e01f9b-a5e1-42db-9a25-0a6952479f42
+		summarizeBy: sum
+		sourceColumn: CurrMonthOffset
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthCompleted
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 43036f9f-faf2-4e5e-898b-bd39eaeee393
+		summarizeBy: none
+		sourceColumn: MonthCompleted
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 562b660d-5cc0-4342-9596-43b25fdaf052
+		summarizeBy: none
+		sourceColumn: Month Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Short'
+		dataType: string
+		lineageTag: 95d30695-55f7-49c4-a184-9cb49a118d18
+		summarizeBy: none
+		sourceColumn: Month Short
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Initial'
+		dataType: string
+		lineageTag: 3cce8d3a-3c0f-43d5-b106-7978c751e4dd
+		summarizeBy: none
+		sourceColumn: Month Initial
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Month'
+		dataType: int64
+		formatString: 0
+		lineageTag: ba55e60c-12e7-4c2c-842f-f15737e11413
+		summarizeBy: sum
+		sourceColumn: Day of Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Week Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: 986a5ca3-85bd-46df-b60e-7d16ebd64cd7
+		summarizeBy: sum
+		sourceColumn: Week Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start of Week'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7e22ffdb-0380-4354-9c2f-aeec8e4958c6
+		summarizeBy: none
+		sourceColumn: Start of Week
+
+		variation Variation
+			isDefault
+			relationship: 7d985f84-4769-4af2-9e05-377755122a46
+			defaultHierarchy: LocalDateTable_ef160428-5d02-40b9-bc02-0af6c4ebf445.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'End of Week'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5feb4785-63c0-43bd-b973-85760d43ba9a
+		summarizeBy: none
+		sourceColumn: End of Week
+
+		variation Variation
+			isDefault
+			relationship: 189f499c-4320-4761-b3c5-c30c84e95f92
+			defaultHierarchy: LocalDateTable_5f488413-d29f-46e4-b549-26470d8b408f.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Week & Year'
+		dataType: string
+		lineageTag: ad081711-1b2e-409e-9638-004f4eeedd83
+		summarizeBy: none
+		sourceColumn: Week & Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeeknYear
+		dataType: int64
+		formatString: 0
+		lineageTag: e2b2df70-30f2-45c8-ab0c-80f733c5e51b
+		summarizeBy: sum
+		sourceColumn: WeeknYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column CurrWeekOffset
+		dataType: int64
+		formatString: 0
+		lineageTag: 2ae4fd48-ff78-40c7-9421-ef0c7bf2b08d
+		summarizeBy: sum
+		sourceColumn: CurrWeekOffset
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekCompleted
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: ca698129-4b72-4ef6-a095-1f728e548aad
+		summarizeBy: none
+		sourceColumn: WeekCompleted
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Week Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: b82d162d-63ec-4f03-b00c-d92a38e7980f
+		summarizeBy: sum
+		sourceColumn: Day of Week Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Week Name'
+		dataType: string
+		lineageTag: 2bdf902f-68a2-4557-91c4-dd17567e8f63
+		summarizeBy: none
+		sourceColumn: Day of Week Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Week Initial'
+		dataType: string
+		lineageTag: 0ab42f4d-16fb-44a0-8120-ab0a8b7321fa
+		summarizeBy: none
+		sourceColumn: Day of Week Initial
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateInt
+		dataType: int64
+		formatString: 0
+		lineageTag: e7a31250-2a12-4c3e-9626-287134f06f7b
+		summarizeBy: sum
+		sourceColumn: DateInt
+
+		annotation SummarizationSetBy = Automatic
+
+	column CurrDayOffset
+		dataType: double
+		lineageTag: 18e6d6c3-3e0e-47bb-a976-a6dedffc07bb
+		summarizeBy: sum
+		sourceColumn: CurrDayOffset
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column IsAfterToday
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f3d53cea-1d86-49fe-892a-bfbc0497c0f4
+		summarizeBy: none
+		sourceColumn: IsAfterToday
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsWeekDay
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: d068207a-b2b5-4204-9ef8-14efea1d08b3
+		summarizeBy: none
+		sourceColumn: IsWeekDay
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsHoliday
+		dataType: string
+		lineageTag: bab019fc-f8a4-487b-a1af-ca3304155a0c
+		summarizeBy: none
+		sourceColumn: IsHoliday
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsBusinessDay
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: d2df0b7b-4703-4ec1-be59-4fef30cf95bf
+		summarizeBy: none
+		sourceColumn: IsBusinessDay
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day Type'
+		dataType: string
+		lineageTag: ce2246e4-bad5-44e4-8955-e2850e62ae20
+		summarizeBy: none
+		sourceColumn: Day Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ISO Year'
+		dataType: double
+		lineageTag: 71569d0a-5395-4a65-80f2-8a85e562f572
+		summarizeBy: sum
+		sourceColumn: ISO Year
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ISO Quarter'
+		dataType: string
+		lineageTag: 5f1c0303-f0a2-48a3-a05c-7dcd16b37b20
+		summarizeBy: none
+		sourceColumn: ISO Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ISO Quarter & Year'
+		dataType: string
+		lineageTag: 28c5191d-ac07-4aee-8628-b15e97835e07
+		summarizeBy: none
+		sourceColumn: ISO Quarter & Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ISO QuarternYear'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f1a608c-4ceb-4100-98fb-335b2e8dbdd1
+		summarizeBy: sum
+		sourceColumn: ISO QuarternYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Year'
+		dataType: string
+		lineageTag: 506794c3-ba2d-4ac4-a90d-81ba074188dc
+		summarizeBy: none
+		sourceColumn: Fiscal Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal CurrYearOffset'
+		dataType: int64
+		formatString: 0
+		lineageTag: f45c1e69-08db-45e9-9ea2-c9f51e2613ad
+		summarizeBy: sum
+		sourceColumn: Fiscal CurrYearOffset
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Quarter'
+		dataType: string
+		lineageTag: a18d698e-efeb-437d-95db-c0336b71c83c
+		summarizeBy: none
+		sourceColumn: Fiscal Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column FQuarternYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 287b14fd-7395-4885-a670-55c0f6a760c1
+		summarizeBy: sum
+		sourceColumn: FQuarternYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Period'
+		dataType: string
+		lineageTag: 75c98837-3605-4c57-bfd4-960b56cda7a6
+		summarizeBy: none
+		sourceColumn: Fiscal Period
+
+		annotation SummarizationSetBy = Automatic
+
+	column FPeriodnYear
+		dataType: int64
+		formatString: 0
+		lineageTag: a534230c-717c-4bb6-ad6a-32ba3336d5fa
+		summarizeBy: sum
+		sourceColumn: FPeriodnYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Week'
+		dataType: string
+		lineageTag: a5937c0d-16ea-4e76-b3bf-f315d10ae63c
+		summarizeBy: none
+		sourceColumn: Fiscal Week
+
+		annotation SummarizationSetBy = Automatic
+
+	column FWeeknYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 33de5f3c-4db8-4506-8603-5b3e3e2c2069
+		summarizeBy: sum
+		sourceColumn: FWeeknYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFW
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: b855c025-ee1f-464f-a206-335315b7320b
+		summarizeBy: none
+		sourceColumn: IsCurrentFW
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ISO CurrYearOffset'
+		dataType: int64
+		formatString: 0
+		lineageTag: 72dd9bfe-0144-4f3a-9f10-8d8b67f4fde8
+		summarizeBy: sum
+		sourceColumn: ISO CurrYearOffset
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ISO CurrQuarterOffset'
+		dataType: int64
+		formatString: 0
+		lineageTag: 23705ce4-2979-4523-98cd-3e05492217f3
+		summarizeBy: sum
+		sourceColumn: ISO CurrQuarterOffset
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFY
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 0d69e551-af57-47e3-bb5a-c10103c88650
+		summarizeBy: none
+		sourceColumn: IsCurrentFY
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFQ
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: a1cc946c-b047-4118-8544-d44e28f98f1b
+		summarizeBy: none
+		sourceColumn: IsCurrentFQ
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFP
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: bc2bed50-7750-4e90-b2ef-4157835e4891
+		summarizeBy: none
+		sourceColumn: IsCurrentFP
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPYTD
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: dfb2b1b8-af9a-4adc-a1db-b813bc4d56e1
+		summarizeBy: none
+		sourceColumn: IsPYTD
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPFYTD
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f9bbcda7-3e03-408f-baaa-a7095f523212
+		summarizeBy: none
+		sourceColumn: IsPFYTD
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Week Number 2' =
+			
+			/*
+			To permit proper day of the week sorting in the Deneb visual,
+			convert the 0-6 Monday-to-Sunday to 0-6 Sunday-to-Saturday
+			by adding 1 and wrapping
+			*/
+			VAR _NewNumber = Dates[Day of Week Number] + 1
+			VAR _Result = IF( _NewNumber = 7, 0, _NewNumber )
+			RETURN
+			_Result
+		formatString: 0
+		lineageTag: 2fcc0758-8c0e-479d-bec2-26d323826711
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month of Quarter' =
+			
+			/*
+			Calculate the placement of the month within the quarter
+			*/
+			VAR _CurrentMonth = MONTH( Dates[Date] )
+			VAR _CurrentQuarter = QUARTER( Dates[Date] )
+			VAR _Result = _CurrentMonth - ( _CurrentQuarter - 1 ) * 3
+			
+			RETURN
+			_Result
+		formatString: 0
+		lineageTag: d02fb64f-84c1-4ad5-8842-544a5bab8b81
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Week of Month' =
+			
+			/*
+			1. Extract the 'week of year' from the date
+			2. Extract the 'week of year' from the date of the first day of the month the date falls within
+			3. Subtract the two week numbers and add one (so that the first week does not appear as zero)
+			*/
+			VAR _CurrentWeek = WEEKNUM( Dates[Date] )
+			VAR _WeekOfFirstOfTheMonth = WEEKNUM( DATE( YEAR( Dates[Date] ), MONTH( Dates[Date] ), 1 ) )
+			VAR _Result = _CurrentWeek - _WeekOfFirstOfTheMonth + 1
+			
+			RETURN
+			_Result
+		formatString: 0
+		lineageTag: 5b35b4e4-2a9c-4022-b7f8-6e778460462f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dates = m
+		mode: import
+		queryGroup: 'Funções e Tabelas de Apoio'
+		source =
+				let
+				    Source = #"Extended Date Table"(fxStartDate, fxEndDate, 7, null, 0)
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,131 @@
+table dCondicaoPagamento
+	isHidden
+	lineageTag: 91b0acb5-3452-451c-bb58-d86bf47e364d
+
+	column e4_filial
+		dataType: string
+		isHidden
+		lineageTag: 4590591c-3bb3-446a-b049-526adbdda38e
+		summarizeBy: none
+		sourceColumn: e4_filial
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column e4_codigo
+		dataType: string
+		isHidden
+		lineageTag: 4f0739d1-ea3f-4d30-9e35-a5e9e28f528e
+		summarizeBy: none
+		sourceColumn: e4_codigo
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column e4_tipo
+		dataType: string
+		isHidden
+		lineageTag: ae5cce1e-d476-42bd-ad53-b83f32802da9
+		summarizeBy: none
+		sourceColumn: e4_tipo
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column e4_cond
+		dataType: string
+		isHidden
+		lineageTag: 1c2a3696-21c4-4949-9ab6-dd1e4aa01a45
+		summarizeBy: none
+		sourceColumn: e4_cond
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column e4_descri
+		dataType: string
+		isHidden
+		lineageTag: 49cf567b-69de-4c24-a87e-c5a2c57dfe94
+		summarizeBy: none
+		sourceColumn: e4_descri
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column create_date
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: aee48925-1def-4c65-bfb1-7a3eda2ea9a0
+		summarizeBy: none
+		sourceColumn: create_date
+
+		variation Variation
+			isDefault
+			relationship: 6216a7f3-da96-4d7d-b6c8-daecbb6294f2
+			defaultHierarchy: LocalDateTable_936d4543-9175-4cc3-a53a-341e5c78799b.'Hierarquia de datas'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column update_date
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 5eb155d8-2fb5-4c94-bf37-551f6d3bb49f
+		summarizeBy: none
+		sourceColumn: update_date
+
+		variation Variation
+			isDefault
+			relationship: cd91526d-53a2-4de7-8a37-918f787dafd8
+			defaultHierarchy: LocalDateTable_88d40402-64b2-4068-830e-277540f21dcb.'Hierarquia de datas'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column create_by
+		dataType: string
+		isHidden
+		lineageTag: f4828674-4bb2-43c1-b685-1f5664eb2f22
+		summarizeBy: none
+		sourceColumn: create_by
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column update_by
+		dataType: string
+		isHidden
+		lineageTag: 534f4895-497a-418d-8f48-e32350bc6e4e
+		summarizeBy: none
+		sourceColumn: update_by
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dCondicaoPagamento = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    wididata_d_condicao_pagamento = Fonte{[Schema="wididata",Item="d_condicao_pagamento"]}[Data]
+				in
+				    wididata_d_condicao_pagamento
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

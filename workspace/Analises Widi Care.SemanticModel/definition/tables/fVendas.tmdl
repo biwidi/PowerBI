@@ -1,0 +1,492 @@
+table fVendas
+	isHidden
+	lineageTag: 1e269d51-300a-4755-a340-b79e0d5e592c
+
+	/// [f2_filial]
+	column 'Código Filial'
+		dataType: string
+		isHidden
+		lineageTag: d15ecddd-889b-482d-bd34-6ef0219b8a73
+		summarizeBy: none
+		sourceColumn: Código Filial
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [f2_cond]
+	column 'Código Condição de Pagamento'
+		dataType: string
+		isHidden
+		lineageTag: d331cee3-b55a-447f-bada-1a0fd51aa738
+		summarizeBy: none
+		sourceColumn: Código Condição de Pagamento
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [f2_doc]
+	column 'Código Documento'
+		dataType: string
+		isHidden
+		lineageTag: 2322fc0b-e484-4f94-9cf0-b062592f3144
+		summarizeBy: none
+		sourceColumn: Código Documento
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [f2_client]
+	column 'Código Cliente'
+		dataType: string
+		isHidden
+		lineageTag: e53b320a-c2a5-4b65-bcdb-a4a1e8cb52fd
+		summarizeBy: none
+		sourceColumn: Código Cliente
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [f2_loja]
+	column 'Código Loja'
+		dataType: string
+		isHidden
+		lineageTag: 61204080-e1bc-44ab-83b6-b787a5231ed8
+		summarizeBy: none
+		sourceColumn: Código Loja
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column f2_emissao
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 5bc69a61-d4ea-44ab-8a11-cc8a1e7409d3
+		summarizeBy: none
+		sourceColumn: f2_emissao
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// [f2_vend1]
+	column 'Código Vendedor'
+		dataType: string
+		isHidden
+		lineageTag: 461d2e15-6577-493f-8797-365020c644d6
+		summarizeBy: none
+		sourceColumn: Código Vendedor
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [f2_volume1]
+	/// 
+	column Volume
+		dataType: double
+		isHidden
+		lineageTag: 95b42a47-4e33-4e2d-a17f-203877ffdab5
+		summarizeBy: sum
+		sourceColumn: Volume
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column f2_desccab
+		dataType: double
+		isHidden
+		lineageTag: 9d4d7a84-9fd1-4a3f-8552-d3619279f1ce
+		summarizeBy: sum
+		sourceColumn: f2_desccab
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [f2_descont]
+	column Desconto
+		dataType: double
+		isHidden
+		lineageTag: b75ba4f3-850a-4e5a-8385-90df13819290
+		summarizeBy: sum
+		sourceColumn: Desconto
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [d2_item] - Item da Nota Fiscal
+	/// 
+	column 'Linha da Nota Fiscal'
+		dataType: string
+		isHidden
+		lineageTag: f4cc9f7c-451e-44ff-b06d-aae9ab76be5b
+		summarizeBy: none
+		sourceColumn: Linha da Nota Fiscal
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [d2_local] - Código do Armazém
+	/// 
+	column 'Código Armazém'
+		dataType: string
+		isHidden
+		lineageTag: 14bf87b1-ff83-4bd0-8ad5-96990ff52ec0
+		summarizeBy: none
+		sourceColumn: Código Armazém
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [d2_cod]
+	column 'Código Produto'
+		dataType: string
+		isHidden
+		lineageTag: 22c754d9-d2d8-44f9-90a6-cfeda1e5ef94
+		summarizeBy: none
+		sourceColumn: Código Produto
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [d2_tipo]
+	column d2_tipo
+		dataType: string
+		isHidden
+		lineageTag: 3f08eac2-fda6-41bd-9d99-dd0cf3f6af60
+		summarizeBy: none
+		sourceColumn: d2_tipo
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [d2_quant] - Quantidade do Produto
+	/// 
+	column Quantidade
+		dataType: double
+		isHidden
+		lineageTag: 5de0ed05-31a7-4c4c-b6f8-34149cf57b68
+		summarizeBy: sum
+		sourceColumn: Quantidade
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [d2_prunit] -Preço de Tabela - Preço unitário de tabela.
+	column 'Preço Tabela'
+		dataType: double
+		isHidden
+		lineageTag: f36dac45-7478-458c-9260-17b4d3251d3e
+		summarizeBy: sum
+		sourceColumn: Preço Tabela
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CFOP
+		dataType: string
+		isHidden
+		lineageTag: 2d8cb8f8-2bb5-4b74-ad41-34f3cfbbe932
+		summarizeBy: none
+		sourceColumn: CFOP
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [d2_descon]
+	column d2_descon
+		dataType: double
+		isHidden
+		lineageTag: 3cc6a761-9970-4d9f-b74a-de1b1d48a959
+		summarizeBy: sum
+		sourceColumn: d2_descon
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [d2_qtdedev]
+	column d2_qtdedev
+		dataType: double
+		isHidden
+		lineageTag: 588995b4-303a-4066-a869-dba28867a025
+		summarizeBy: sum
+		sourceColumn: d2_qtdedev
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column d2_valdev
+		dataType: double
+		isHidden
+		lineageTag: 92259f2f-d511-4c56-ac14-1646fa65a8ba
+		summarizeBy: sum
+		sourceColumn: d2_valdev
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [d2_comis1] - Percentual Comissao 1
+	/// 
+	column '% Comissão'
+		dataType: double
+		isHidden
+		lineageTag: fb6bf7db-aff1-4b97-97f6-3475441fb818
+		summarizeBy: sum
+		sourceColumn: % Comissão
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column d2_valicm
+		dataType: double
+		isHidden
+		lineageTag: af13a99c-606c-44a4-be36-10ce29acb3ce
+		summarizeBy: sum
+		sourceColumn: d2_valicm
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column d2_valimp1
+		dataType: double
+		isHidden
+		lineageTag: 664431f4-ce3f-4c59-831c-c6af6b891380
+		summarizeBy: sum
+		sourceColumn: d2_valimp1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [d2_pedido]
+	column 'Código Pedido'
+		dataType: string
+		isHidden
+		lineageTag: 313b9199-e41c-4263-b14f-9ecce4884f41
+		summarizeBy: none
+		sourceColumn: Código Pedido
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [d2_itempv]
+	column d2_itempv
+		dataType: string
+		isHidden
+		lineageTag: 9e334a7a-6a4c-4693-b98c-264d2c7f3743
+		summarizeBy: none
+		sourceColumn: d2_itempv
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column d2_valipi
+		dataType: double
+		isHidden
+		lineageTag: c49b608d-4dd7-4e22-b534-b6133859496a
+		summarizeBy: sum
+		sourceColumn: d2_valipi
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [d2_ipi]
+	column d2_ipi
+		dataType: double
+		isHidden
+		lineageTag: fa01be4e-f4cb-45ef-87e5-9ca7462ada39
+		summarizeBy: sum
+		sourceColumn: d2_ipi
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [d2_grupo]
+	column d2_grupo
+		dataType: string
+		isHidden
+		lineageTag: 6496dc2b-9123-4fa6-a7c0-6a8e11c17556
+		summarizeBy: none
+		sourceColumn: d2_grupo
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [d2_total]
+	column Total
+		dataType: double
+		isHidden
+		lineageTag: ce5a0fc7-15ad-403b-9700-d0c4cd691278
+		summarizeBy: sum
+		sourceColumn: Total
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column chave_cli
+		dataType: string
+		isHidden
+		lineageTag: b4203bc7-04bf-4976-98f9-a28b4fb79a15
+		summarizeBy: none
+		sourceColumn: chave_cli
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [f2_serie]
+	column 'Série Nota Fiscal'
+		dataType: string
+		isHidden
+		lineageTag: 36ced48f-bcde-4758-ad88-e2132246fb5d
+		summarizeBy: none
+		sourceColumn: Série Nota Fiscal
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// [f2_dautnfe]
+	column Emissão
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 5dbfaaca-f148-4e38-b0f1-46594c4cb1a2
+		summarizeBy: none
+		sourceColumn: Emissão
+
+		variation Variation
+			isDefault
+			relationship: 1e3438cd-a0de-41d5-a8fa-420bb440ed5c
+			defaultHierarchy: LocalDateTable_d2d4fbf8-a77e-47e6-baca-91a3b09320ca.'Hierarquia de datas'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Familia = RELATED( dProdutos[dFamilia.Família] )
+		isHidden
+		lineageTag: 8d59f355-5af6-4a32-9f40-587b25023737
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column tabela_de_origem
+		dataType: string
+		isHidden
+		lineageTag: 1ce3bbec-8aad-47ae-9f64-42155b872ada
+		summarizeBy: none
+		sourceColumn: tabela_de_origem
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column f2_est
+		dataType: string
+		isHidden
+		lineageTag: 492cc927-92c3-4173-88fa-965e3ff0e6ef
+		summarizeBy: none
+		sourceColumn: f2_est
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fVendas = m
+		mode: import
+		queryGroup: 'Tabelas Fato'
+		source =
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    wididata_f_vendas = Fonte{[Schema="wididata",Item="fvendas"]}[Data],
+				    #"Personalização Adicionada" = Table.AddColumn(wididata_f_vendas, "tabela_de_origem", each "FVENDAS API"),
+				    #"+ Consulta - fVendas Legado" = Table.Combine({#"Personalização Adicionada", #"fVendas Legado"}),
+				    #"Outras Colunas Removidas" = Table.SelectColumns(#"+ Consulta - fVendas Legado",{"f2_filial", "f2_cond", "f2_doc", "f2_serie", "f2_client", "f2_loja", "f2_emissao", "f2_vend1", "f2_est", "f2_volume1", "f2_desccab", "f2_descont", "f2_dautnfe", "d2_item", "d2_local", "d2_cod", "d2_tipo", "d2_quant", "d2_prunit", "d2_cf", "d2_descon", "d2_qtdedev", "d2_valdev", "d2_comis1", "d2_valicm", "d2_valimp1", "d2_pedido", "d2_itempv", "d2_valipi", "d2_ipi", "d2_grupo", "d2_total", "tabela_de_origem"}),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Outras Colunas Removidas",{{"d2_item", type text}, {"f2_filial", type text}, {"f2_cond", type text}, {"f2_doc", type text}, {"f2_serie", type text}, {"f2_client", type text}, {"f2_loja", type text}, {"d2_local", type text}, {"d2_cod", type text}, {"d2_tipo", type text}, {"d2_cf", type text}, {"d2_pedido", type text}, {"d2_itempv", type text}, {"d2_grupo", type text}}),
+				    #"+ Coluna - chave_cliente" = Table.AddColumn(#"Tipo Alterado", "chave_cli", each Text.From( [f2_client]) & Text.From( [f2_loja]), type text),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"+ Coluna - chave_cliente",{{"f2_filial", "Código Filial"}, {"f2_cond", "Código Condição de Pagamento"}, {"f2_doc", "Código Documento"}, {"f2_client", "Código Cliente"}, {"f2_loja", "Código Loja"}, {"f2_dautnfe", "Emissão"}, {"f2_vend1", "Código Vendedor"}, {"f2_volume1", "Volume"}, {"f2_descont", "Desconto"}, {"d2_cf", "CFOP"}, {"d2_cod", "Código Produto"}, {"d2_total", "Total"}, {"f2_serie", "Série Nota Fiscal"}, {"d2_pedido", "Código Pedido"}, {"d2_item", "Linha da Nota Fiscal"}, {"d2_comis1", "% Comissão"}, {"d2_local", "Código Armazém"}, {"d2_quant", "Quantidade"}, {"d2_prunit", "Preço Tabela"}}),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Colunas Renomeadas",{{"Código Filial", type text}}),
+				    SubstituirVazioOuNulo =
+				        Table.ReplaceValue(
+				            #"Tipo Alterado1",
+				            each [Código Vendedor],
+				            each if [Código Filial] = "03001"
+				                 and ( [Código Vendedor] = null or Text.Trim([Código Vendedor]) = "" )
+				                 then "000785"
+				                 else [Código Vendedor],
+				            Replacer.ReplaceValue,
+				            {"Código Vendedor"}
+				        ),
+				    #"Linhas Filtradas" = Table.SelectRows(SubstituirVazioOuNulo, each [f2_emissao] > #date(2022, 12, 31)),
+				    // Filtro aplicado por solicitação do (Foguinho) na reunião de conferencia de bases (Protheus vs BI)
+				    #"- d2_tipo <> D <> B" = Table.SelectRows(#"Linhas Filtradas", each ([d2_tipo] <> "B" and [d2_tipo] <> "D"))
+				in
+				    #"- d2_tipo <> D <> B"
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

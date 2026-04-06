@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "8c7f07e00e237c376b6e",
+  "position": {
+    "x": 48,
+    "y": 11.069937839704513,
+    "z": 1000,
+    "height": 707.16000558799146,
+    "width": 239.84865319359778,
+    "tabOrder": 8005
+  },
+  "visualGroup": {
+    "displayName": "Segmentações",
+    "groupMode": "ScaleMode",
+    "objects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "80D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "parentGroupName": "5ff3dbd305cf172ddab7"
+}

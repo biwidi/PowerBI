@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "cafbaef5a4d395f0da03",
+  "position": {
+    "x": 67.720287077743961,
+    "y": 58.485702476233413,
+    "z": 3000,
+    "height": 189.30898433096607,
+    "width": 243.17739450644422,
+    "tabOrder": 9005
+  },
+  "visualGroup": {
+    "displayName": "Calendário",
+    "groupMode": "ScaleMode"
+  }
+}

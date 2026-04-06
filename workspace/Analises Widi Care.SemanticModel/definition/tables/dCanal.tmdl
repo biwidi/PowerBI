@@ -1,0 +1,37 @@
+table dCanal
+	lineageTag: 532b17ae-c51c-48e0-b93a-93e11a97868f
+
+	column cnpj
+		dataType: string
+		isHidden
+		lineageTag: ffb9f02b-7152-4fa3-85b8-ce4ad9ace3f8
+		summarizeBy: none
+		sourceColumn: cnpj
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column canal
+		dataType: string
+		lineageTag: 76ca346d-8fde-42a2-a578-8a3f99a1502c
+		summarizeBy: none
+		sourceColumn: canal
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dCanal = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    legado_cliente_canal = Fonte{[Schema="legado",Item="cliente_canal"]}[Data],
+				    #"Linhas Filtradas1" = Table.SelectRows(legado_cliente_canal, each ([canal] <> ""))
+				in
+				    #"Linhas Filtradas1"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

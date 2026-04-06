@@ -1,0 +1,62 @@
+table SeleçãoColunasTabela
+	isHidden
+	lineageTag: 241b380c-de4f-4924-a5bd-83c7b7222c26
+
+	column SeleçãoColunasTabela
+		isHidden
+		lineageTag: 8c092a56-ab78-40d5-b05d-2a59d52843bc
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'SeleçãoColunasTabela Pedido'
+
+		relatedColumnDetails
+			groupByColumn: 'SeleçãoColunasTabela Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SeleçãoColunasTabela Campos'
+		isHidden
+		lineageTag: c98d26d1-a9a7-46b2-ba4d-0b085e79d249
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'SeleçãoColunasTabela Pedido'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SeleçãoColunasTabela Pedido'
+		isHidden
+		formatString: 0
+		lineageTag: 0b1109d0-baef-4cbe-9020-30573d413c73
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition SeleçãoColunasTabela = calculated
+		mode: import
+		source =
+				{
+				    ("Faturamento", NAMEOF('Medidas'[Total Vendas]), 0),
+				    ("% Faturamento", NAMEOF('Medidas'[Variação Vendas (Vendas/Vendas ALLSELECTED)]), 1),
+				    ("Fat. Anterior", NAMEOF('Medidas'[Total Vendas SPLY]), 2),
+				    ("Variação Ano Atual x Anterior", NAMEOF('Medidas'[Variação Vendas (Total/SPLY)]), 3),
+				    ("Bonificações", NAMEOF('Medidas'[Total Bonificações]), 4),
+				    ("Bonificação Anterior", NAMEOF('Medidas'[Total Bonificações SPLY]), 5),
+				    ("Percentual da Bonificação", NAMEOF('Medidas'[Variação Vendas (Total Bonificaçoes / Faturamento )]), 6),
+				    ("Qtd de Produtos Atual", NAMEOF('Medidas'[Total Quantidade Vendas]), 7),
+				    ("Qtd de Produtos Anterior", NAMEOF('Medidas'[Total Quantidade SPLY]), 8),
+				    ("Preço Médio Atual", NAMEOF('Medidas'[Preço Médio]), 9),
+				    ("Preço Médio Anterior", NAMEOF('Medidas'[Preço Médio (SPLY)]), 10),
+				    ("Nº Clientes", NAMEOF('Medidas'[N Clientes]), 11),
+				    ("Nº Familias", NAMEOF('Medidas'[Nº de Familias]), 11),
+				    ("Nº Produtos", NAMEOF('Medidas'[Nº Produtos]), 12)
+				}
+
+	annotation PBI_Id = 611ab76ed2fe4f36901f483e55832572
+

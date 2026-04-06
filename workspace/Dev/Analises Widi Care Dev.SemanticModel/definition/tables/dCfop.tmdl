@@ -1,0 +1,97 @@
+table dCfop
+	isHidden
+	lineageTag: 74fe2b56-9205-4700-b06c-a3036d5ff6ae
+
+	column CFOP
+		dataType: string
+		isHidden
+		lineageTag: 62dc8b7b-70b8-4ded-be63-96de88cd17de
+		summarizeBy: none
+		sourceColumn: CFOP
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo
+		dataType: string
+		isHidden
+		lineageTag: fbedbc8a-dd51-4913-82a3-46692ba99ec7
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column descricao
+		dataType: string
+		lineageTag: 0b071cdc-511b-4cfe-b9d9-98d4d3bd3795
+		summarizeBy: none
+		sourceColumn: descricao
+
+		annotation SummarizationSetBy = Automatic
+
+	column createdat
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b3f89612-3a85-42c0-a249-c1a787513f8e
+		summarizeBy: none
+		sourceColumn: createdat
+
+		variation Variation
+			isDefault
+			relationship: f30f707f-236a-4598-890b-ec655a11e2ad
+			defaultHierarchy: LocalDateTable_16994ec4-79b8-43bf-a585-4da2a18fa286.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column updatedat
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 91646499-127f-440f-89ca-e21540628db6
+		summarizeBy: none
+		sourceColumn: updatedat
+
+		variation Variation
+			isDefault
+			relationship: 8a0ff751-7bab-449e-8693-467f7478c2b3
+			defaultHierarchy: LocalDateTable_fc0a94c5-0270-4279-8318-76d8993230bf.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column createdby
+		dataType: string
+		lineageTag: 4ac76b9a-2759-4311-9c1d-42abe9f6c108
+		summarizeBy: none
+		sourceColumn: createdby
+
+		annotation SummarizationSetBy = Automatic
+
+	column lastupdatedby
+		dataType: string
+		lineageTag: a68de3b8-3447-4ab9-8e46-50b625a0bbc4
+		summarizeBy: none
+		sourceColumn: lastupdatedby
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dCfop = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    #"Linhas Filtradas" = Table.SelectRows(Fonte, each not Text.StartsWith([Name], "public")),
+				    wididata_d_cfop = #"Linhas Filtradas"{[Schema="wididata",Item="d_cfop"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(wididata_d_cfop,{{"cfop", type text}}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Tipo Alterado",{{"cfop", "CFOP"}, {"tipo", "Tipo"}})
+				in
+				    #"Colunas Renomeadas"
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

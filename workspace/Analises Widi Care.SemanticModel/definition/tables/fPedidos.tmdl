@@ -1,0 +1,515 @@
+table fPedidos
+	isHidden
+	lineageTag: ceb27f08-9652-41d6-b1ed-d612b4c5dcf3
+
+	column c5_nota
+		dataType: string
+		isHidden
+		lineageTag: 997075fa-bee6-46e5-8396-f2bf1a55dac2
+		summarizeBy: none
+		sourceColumn: c5_nota
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_filial
+		dataType: string
+		isHidden
+		lineageTag: 03764918-d94d-4209-9f95-567b567afab8
+		summarizeBy: none
+		sourceColumn: c5_filial
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_num
+		dataType: string
+		isHidden
+		lineageTag: 36114484-3658-4a88-ba87-da728c2c076f
+		summarizeBy: none
+		sourceColumn: c5_num
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_tipo
+		dataType: string
+		isHidden
+		lineageTag: c0153c95-60ba-47a8-b583-6d686c04d980
+		summarizeBy: none
+		sourceColumn: c5_tipo
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_client
+		dataType: string
+		isHidden
+		lineageTag: 2a15142a-5877-494d-916b-173999e3d93f
+		summarizeBy: none
+		sourceColumn: c5_client
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_lojacli
+		dataType: string
+		isHidden
+		lineageTag: 583b6a42-d17e-4171-9393-65aa60b9180b
+		summarizeBy: none
+		sourceColumn: c5_lojacli
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_condpag
+		dataType: string
+		isHidden
+		lineageTag: b7b68aa9-091e-4362-a631-5dab4286f3ae
+		summarizeBy: none
+		sourceColumn: c5_condpag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_tabela
+		dataType: string
+		isHidden
+		lineageTag: 6c816baf-60a2-41d7-8d40-d3d4fe7bd86f
+		summarizeBy: none
+		sourceColumn: c5_tabela
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_vend1
+		dataType: string
+		isHidden
+		lineageTag: 0a2935d0-db70-44c1-8f16-0b627723913d
+		summarizeBy: none
+		sourceColumn: c5_vend1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_emissao
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: eba2d498-894e-4618-aa56-66df08a917e6
+		summarizeBy: none
+		sourceColumn: c5_emissao
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column c5_liberok
+		dataType: string
+		isHidden
+		lineageTag: af607c39-170c-4e9d-9113-e6073390b200
+		summarizeBy: none
+		sourceColumn: c5_liberok
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c6_produto
+		dataType: string
+		isHidden
+		lineageTag: 243045b3-ef1d-40b3-9991-4817eef87ca4
+		summarizeBy: none
+		sourceColumn: c6_produto
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c6_num
+		dataType: string
+		isHidden
+		lineageTag: fbcb0a0b-43bf-47d6-8795-bebc2742d0d9
+		summarizeBy: none
+		sourceColumn: c6_num
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c6_qtdven
+		dataType: double
+		isHidden
+		lineageTag: 5560d054-696a-4c3e-aa79-cde1522828c2
+		summarizeBy: sum
+		sourceColumn: c6_qtdven
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column c6_qtdent
+		dataType: double
+		isHidden
+		lineageTag: 68b9e601-61c7-4f0f-8b6d-284b25610e7d
+		summarizeBy: sum
+		sourceColumn: c6_qtdent
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column c6_prcven
+		dataType: double
+		isHidden
+		lineageTag: 35d845b3-cb45-4452-8c4f-adf2ea9c16df
+		summarizeBy: sum
+		sourceColumn: c6_prcven
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column c6_valor
+		dataType: double
+		isHidden
+		lineageTag: 7e958d29-e3e4-444b-8508-12c72b54b436
+		summarizeBy: sum
+		sourceColumn: c6_valor
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column c6_tes
+		dataType: string
+		isHidden
+		lineageTag: 84ed582b-a0eb-4d52-ba77-aacc06c56c2b
+		summarizeBy: none
+		sourceColumn: c6_tes
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c6_cf
+		dataType: string
+		isHidden
+		lineageTag: 302d11f6-0714-4d69-8abd-3026c3160ce8
+		summarizeBy: none
+		sourceColumn: c6_cf
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c6_entreg
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 058efc93-d425-4887-a916-2bd18c8829ac
+		summarizeBy: none
+		sourceColumn: c6_entreg
+
+		variation Variation
+			isDefault
+			relationship: d24ecd55-33a6-4b24-a295-39a4e63d6835
+			defaultHierarchy: LocalDateTable_73bdb95a-d132-4fcc-85a9-56eb48acfd66.'Hierarquia de datas'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column c6_valdesc
+		dataType: double
+		isHidden
+		lineageTag: 73cafeb6-84c5-420e-a85d-89594ec8db1b
+		summarizeBy: sum
+		sourceColumn: c6_valdesc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column c6_prunit
+		dataType: double
+		isHidden
+		lineageTag: 611e369a-b060-4d69-9e5b-d0f3a512087e
+		summarizeBy: sum
+		sourceColumn: c6_prunit
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column create_date
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: b91f3224-e88e-46ae-8df6-28951bdbd19f
+		summarizeBy: none
+		sourceColumn: create_date
+
+		variation Variation
+			isDefault
+			relationship: 5543153a-7e58-4b9e-8738-baacc15ae74b
+			defaultHierarchy: LocalDateTable_3d76889c-509b-4e29-ac94-0744a98d40f8.'Hierarquia de datas'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column update_date
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: b6725ab5-f53d-4039-9154-dfb10ee1ce05
+		summarizeBy: none
+		sourceColumn: update_date
+
+		variation Variation
+			isDefault
+			relationship: 3ce73b9f-b778-47e5-99cf-e074f751c328
+			defaultHierarchy: LocalDateTable_64fa327a-403a-4792-a670-ef2ba99c5698.'Hierarquia de datas'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column create_by
+		dataType: string
+		isHidden
+		lineageTag: 181ebf69-a966-4be8-8b93-4e7b21335101
+		summarizeBy: none
+		sourceColumn: create_by
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column update_by
+		dataType: string
+		isHidden
+		lineageTag: c9c8106a-6fba-4d05-862a-7d537c564576
+		summarizeBy: none
+		sourceColumn: update_by
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_xstsatv
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 83d5360d-7fe8-4936-bd49-8ddc7c8dcbf8
+		summarizeBy: sum
+		sourceColumn: c5_xstsatv
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_xstsuni
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: db68c31a-c396-422a-be94-bd8c926b32d2
+		summarizeBy: sum
+		sourceColumn: c5_xstsuni
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_xcancel
+		dataType: string
+		isHidden
+		lineageTag: c792bdd7-469c-40c6-a3f8-bcf7014d7591
+		summarizeBy: none
+		sourceColumn: c5_xcancel
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column chave_cli
+		dataType: string
+		isHidden
+		lineageTag: 0913b19b-2734-4d1e-b512-3e9987776f18
+		summarizeBy: none
+		sourceColumn: chave_cli
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column c5_blq
+		dataType: string
+		isHidden
+		lineageTag: 2639e7b9-45e5-4eba-a2ed-74ea99e67ba2
+		summarizeBy: none
+		sourceColumn: c5_blq
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column status_pedido
+		dataType: string
+		isHidden
+		lineageTag: 26b22878-bf1e-45f3-b541-f05b012df6d3
+		summarizeBy: none
+		sourceColumn: status_pedido
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		isHidden
+		lineageTag: 4a8fdd53-e3c4-4c11-a7a7-5023fc2496bc
+		summarizeBy: none
+		sourceColumn: Status
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pedido em Aberto'
+		dataType: string
+		isHidden
+		lineageTag: c6828b98-4ce1-4073-a770-67609a72b70c
+		summarizeBy: none
+		sourceColumn: Pedido em Aberto
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pedido Liberado'
+		dataType: string
+		isHidden
+		lineageTag: 44a4d7dc-ac64-4d01-8246-a92f077e4053
+		summarizeBy: none
+		sourceColumn: Pedido Liberado
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Aguardando Faturamento'
+		dataType: string
+		isHidden
+		lineageTag: 3463735f-1b9f-454e-8e8d-e0550f660297
+		summarizeBy: none
+		sourceColumn: Aguardando Faturamento
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Enviado ao operador logistico'
+		dataType: string
+		isHidden
+		lineageTag: 2a61fa39-a39d-4f17-ba92-8ecd5d63f15e
+		summarizeBy: none
+		sourceColumn: Enviado ao operador logistico
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column ano
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1d78c397-6c52-4730-91d6-22217475e943
+		summarizeBy: sum
+		sourceColumn: ano
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column situacao_pedido
+		dataType: string
+		isHidden
+		lineageTag: 4dced06f-a4f0-4b13-a23f-d7c686c244e1
+		summarizeBy: none
+		sourceColumn: situacao_pedido
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fPedidos = m
+		mode: import
+		queryGroup: 'Tabelas Fato'
+		source = ```
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    wididata_f_pedidos = Fonte{[Schema="wididata",Item="fpedidiscomstatus"]}[Data],
+				    #"Personalização Adicionada" = Table.AddColumn(wididata_f_pedidos, "chave_cli", each [c5_client] & [c5_lojacli]),
+				    #"Linhas Classificadas" = Table.Sort(#"Personalização Adicionada",{{"c5_emissao", Order.Descending}}),
+				    #"+PedidoEmAberto" = Table.AddColumn(#"Linhas Classificadas", 
+				                                "Pedido em Aberto", 
+				                                   each if [c5_liberok] = "" and [c5_nota] = "" and [c5_blq] = ""
+				                                     then "Pedido em Aberto" 
+				                                     else null),
+				    #"+PedidoLiberado" = Table.AddColumn(#"+PedidoEmAberto", 
+				                                "Pedido Liberado", 
+				                                   each if [c5_liberok] <> "" and [c5_nota] = "" and [c5_blq] = ""
+				                                     then "Pedido Liberado" 
+				                                     else null),
+				    #"+AguardandoFaturamento" = Table.AddColumn(#"+PedidoLiberado", 
+				                                "Aguardando Faturamento", 
+				                                   each if [c5_liberok] <> "" and [c5_nota] = "" and [c5_blq] = "" and
+				                                   ([c5_xstsatv] = 18 or [c5_xstsuni] = 5 )                                
+				                                     then "Aguardando Faturamento" 
+				                                     else null),
+				    Personalizar1 = Table.AddColumn(#"+AguardandoFaturamento", 
+				                                "Enviado ao operador logistico", 
+				                                   each if [c5_liberok] <> "" and [c5_nota] = "" and [c5_blq] = "" and
+				                                   (([c5_xstsatv] >= 1 and [c5_xstsatv] <= 17) or ([c5_xstsuni] >= 1 and [c5_xstsuni] <= 4) or ([c5_xstsuni] >= 9 and [c5_xstsuni] <= 13) )                                
+				                                     then "Enviado ao operador logistico" 
+				                                     else null),
+				    #"Coluna Condicional Adicionada" = Table.AddColumn(Personalizar1, "Status", each if [situacao_pedido] = [situacao_pedido] then [situacao_pedido] else null),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Coluna Condicional Adicionada",{{"Status", type text}}),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Tipo Alterado", each [c5_emissao] > #date(2022, 12, 31))
+				in
+				    #"Linhas Filtradas"
+				```
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

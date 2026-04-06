@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "Fluxo Comercial Aline"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "86302c77-e32c-ac4c-4cfa-34df83f8c67f"
+  }
+}

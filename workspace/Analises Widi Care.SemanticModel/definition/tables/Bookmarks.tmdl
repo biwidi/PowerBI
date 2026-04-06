@@ -1,0 +1,29 @@
+table Bookmarks
+	isHidden
+	lineageTag: 84ee66a4-0674-4926-970d-4bce1f525efe
+
+	column Nome
+		isHidden
+		lineageTag: efc5f2e4-008b-4351-bac5-6f508eeb3291
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Nome]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Bookmarks = calculated
+		mode: import
+		source = ```
+				DATATABLE(
+				    "Nome", STRING,
+				    {
+				        {"Bookmark 1"},
+				        {"Bookmark 2"},
+				        {"Bookmark 3"}
+				    }
+				)
+				
+				```
+
+	annotation PBI_Id = 117fd264432a4eed9cddd24deebe6233
+

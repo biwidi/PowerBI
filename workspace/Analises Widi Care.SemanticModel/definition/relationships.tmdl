@@ -1,0 +1,203 @@
+relationship 23472979-f393-3b50-8464-5a0099c790c9
+	fromColumn: fVendas.'Código Filial'
+	toColumn: dFiliais.'Código Filial'
+
+relationship e82f0ab4-55ed-45d1-9e61-ac8ef4e8fc93
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dClientes.Cadastro
+	toColumn: LocalDateTable_18c287b0-97ff-4c1b-a749-a3d4c20f99b7.Date
+
+relationship a5300cfb-1bc5-2876-3a1e-f1dfb850e644
+	fromColumn: fVendas.chave_cli
+	toColumn: dClientes.'Chave Cliente'
+
+relationship e644b357-b2e0-bd66-51e3-138d96d73f5c
+	fromColumn: fVendas.'Código Vendedor'
+	toColumn: dRepresentantes.codigo
+
+relationship 446867db-2437-4866-b584-ab7d9515d1a2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fUltimaAtualizaçãoBanco.'Atualizado em'
+	toColumn: LocalDateTable_76c466af-0cdf-478c-ae56-02c51d4153a7.Date
+
+relationship 97359ce7-3428-2603-d120-b52905e8b2a3
+	fromColumn: fVendas.CFOP
+	toColumn: dCfop.CFOP
+
+relationship 01221b0a-402d-4620-813f-e31d01fa4c96
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fDevolucoes.'Data Autorização Nota Fiscal'
+	toColumn: LocalDateTable_b7dcd000-d0ea-4053-9ab6-68b18f84fea0.Date
+
+relationship 5229a797-9c9d-8cc4-b191-93bd76726275
+	fromColumn: fVendas.'Código Produto'
+	toColumn: dProdutos.'Código Produto'
+
+relationship dee6de8c-b6de-4414-b227-4a6ab5ecd20c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dates.'Start of Quarter'
+	toColumn: LocalDateTable_893a02a3-5a7b-4724-9c6f-c32167014429.Date
+
+relationship c1e826ed-a410-4703-ade3-dc30c980e81c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dates.'End of Quarter'
+	toColumn: LocalDateTable_359885c0-6c8b-4c1c-a607-677831d4198b.Date
+
+relationship 3cd98e3a-b7fb-4fae-aaed-2d51b63883d3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dates.'Start of Month'
+	toColumn: LocalDateTable_17139e60-cf6e-43a2-90b1-b602b4bfe00f.Date
+
+relationship 0105c8e8-9521-473e-b411-377c1f303da6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dates.'End of Month'
+	toColumn: LocalDateTable_de01ce9c-c8b0-4615-844d-43ec02cd769c.Date
+
+relationship 7d985f84-4769-4af2-9e05-377755122a46
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dates.'Start of Week'
+	toColumn: LocalDateTable_ef160428-5d02-40b9-bc02-0af6c4ebf445.Date
+
+relationship 189f499c-4320-4761-b3c5-c30c84e95f92
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dates.'End of Week'
+	toColumn: LocalDateTable_5f488413-d29f-46e4-b549-26470d8b408f.Date
+
+relationship 1e3438cd-a0de-41d5-a8fa-420bb440ed5c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fVendas.Emissão
+	toColumn: LocalDateTable_d2d4fbf8-a77e-47e6-baca-91a3b09320ca.Date
+
+relationship 3ed9a74d-2d2f-af4a-da53-d69a91ccc41d
+	fromColumn: fVendas.'Código Condição de Pagamento'
+	toColumn: dCondicaoPagamento.e4_codigo
+
+relationship c09715b6-d2ec-44bc-bab1-d6d3c910d312
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dates.Date
+	toColumn: LocalDateTable_8b5bb8ea-7edf-4637-8a16-29becff0112f.Date
+
+relationship 1c8e2aee-9f36-8359-db8d-d285b7e9d446
+	fromColumn: fDevolucoes.CFOP
+	toColumn: dCfop.CFOP
+
+relationship c8cfe6d0-4467-dfa6-acbe-31303feb20b9
+	fromColumn: fDevolucoes.chave_cli
+	toColumn: dClientes.'Chave Cliente'
+
+relationship a62b4d34-68c3-7065-172b-7c75caecb936
+	fromColumn: fDevolucoes.'Código Produto'
+	toColumn: dProdutos.'Código Produto'
+
+relationship 4bd16f5d-9e00-842f-d0ff-8637a6136fd4
+	fromColumn: fDevolucoes.'Código Filial'
+	toColumn: dFiliais.'Código Filial'
+
+relationship 644d0ec2-990d-c0c4-8332-584fa1df5a4f
+	fromColumn: fDevolucoes.'Código Condição de Pagamento'
+	toColumn: dCondicaoPagamento.e4_codigo
+
+relationship eae90ae7-7914-5df5-447c-4fad930bf5f0
+	fromColumn: dClientes.CNPJ
+	toColumn: dCanal.cnpj
+
+relationship 1ff0e5b8-012b-091e-14d5-df0b7f91e270
+	fromColumn: dClientes.CNPJ
+	toColumn: dClienteRede.cnpj
+
+relationship f30f707f-236a-4598-890b-ec655a11e2ad
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dCfop.createdat
+	toColumn: LocalDateTable_16994ec4-79b8-43bf-a585-4da2a18fa286.Date
+
+relationship 8a0ff751-7bab-449e-8693-467f7478c2b3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dCfop.updatedat
+	toColumn: LocalDateTable_fc0a94c5-0270-4279-8318-76d8993230bf.Date
+
+relationship 29f1f4d5-3266-4e50-b23b-ad14cc40f7d4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fDevolucoes.createdat
+	toColumn: LocalDateTable_992a8e81-164c-498a-b9d7-8647c0487aad.Date
+
+relationship 249f7e64-503c-463c-917d-8817501fcad5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fDevolucoes.updatedat
+	toColumn: LocalDateTable_869548c7-2b50-46f1-ae26-cf228949a258.Date
+
+relationship d24ecd55-33a6-4b24-a295-39a4e63d6835
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fPedidos.c6_entreg
+	toColumn: LocalDateTable_73bdb95a-d132-4fcc-85a9-56eb48acfd66.Date
+
+relationship 5543153a-7e58-4b9e-8738-baacc15ae74b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fPedidos.create_date
+	toColumn: LocalDateTable_3d76889c-509b-4e29-ac94-0744a98d40f8.Date
+
+relationship 3ce73b9f-b778-47e5-99cf-e074f751c328
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fPedidos.update_date
+	toColumn: LocalDateTable_64fa327a-403a-4792-a670-ef2ba99c5698.Date
+
+relationship 85f1a0cf-9b42-4df0-8855-8e5e2cd8b0e5
+	fromColumn: fPedidos.c6_cf
+	toColumn: dCfop.CFOP
+
+relationship 1ea4eb3b-21f4-19d3-bfe9-5e883557ee4d
+	fromColumn: fPedidos.chave_cli
+	toColumn: dClientes.'Chave Cliente'
+
+relationship c77dc729-91b5-fb3e-0b37-a4bf0a5d6bba
+	fromColumn: fPedidos.c6_produto
+	toColumn: dProdutos.'Código Produto'
+
+relationship 47b2f37b-25f0-ba2c-c483-cc1b7bc8e874
+	fromColumn: fPedidos.c5_filial
+	toColumn: dFiliais.'Código Filial'
+
+relationship 59af7296-8979-66f5-e1df-a26a391c61aa
+	fromColumn: fPedidos.c5_vend1
+	toColumn: dRepresentantes.codigo
+
+relationship e40b7990-d8b3-0087-fb1b-265e6292a5b3
+	crossFilteringBehavior: bothDirections
+	fromColumn: fPedidos.c5_condpag
+	toColumn: dCondicaoPagamento.e4_codigo
+
+relationship 0e9cc302-c132-0b76-ffc0-b80447cef558
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'top7 pedidos vendedor'.codigo
+	toColumn: dRepresentantes.codigo
+
+relationship 6216a7f3-da96-4d7d-b6c8-daecbb6294f2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dCondicaoPagamento.create_date
+	toColumn: LocalDateTable_936d4543-9175-4cc3-a53a-341e5c78799b.Date
+
+relationship cd91526d-53a2-4de7-8a37-918f787dafd8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dCondicaoPagamento.update_date
+	toColumn: LocalDateTable_88d40402-64b2-4068-830e-277540f21dcb.Date
+
+relationship 744b130c-b756-dc82-199d-81aaecc8add4
+	fromColumn: fVendas.f2_emissao
+	toColumn: dCalendario.Date
+
+relationship 7be12495-237f-3541-1e08-e4b8bc21f3d8
+	fromColumn: fDevolucoes.'Data Emissão Nota Fiscal'
+	toColumn: dCalendario.Date
+
+relationship dc138ef7-99bd-9293-d8d7-0d57bc2e9957
+	fromColumn: fPedidos.c5_emissao
+	toColumn: dCalendario.Date
+
+relationship 36f10544-152d-ad98-52b0-50316946410e
+	fromColumn: dClientes.a1_xcodcan
+	toColumn: dCanal_ok.a1_xcodcan
+
+relationship 3178d089-8f31-307c-aa9b-3060fc78409a
+	fromColumn: dProdutos.b1_xcodfam
+	toColumn: dFamilia.'Código Família'
+

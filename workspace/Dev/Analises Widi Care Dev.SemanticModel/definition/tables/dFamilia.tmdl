@@ -1,0 +1,49 @@
+table dFamilia
+	lineageTag: 624a96fc-f5a1-4e26-9553-a99a682c13d8
+
+	column Família
+		dataType: string
+		lineageTag: 3afa8c43-4ff6-4218-8cd9-69c197542f83
+		summarizeBy: none
+		sourceColumn: Família
+
+		annotation SummarizationSetBy = Automatic
+
+	column Descrição
+		dataType: string
+		lineageTag: cfdc8a57-ec8d-4ea3-8862-be039fa7649b
+		summarizeBy: none
+		sourceColumn: Descrição
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Código Família'
+		dataType: string
+		isHidden
+		lineageTag: c7becfd9-0972-49ba-bedc-b58b0f615b01
+		summarizeBy: none
+		sourceColumn: Código Família
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dFamilia = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    #"Linhas Filtradas" = Table.SelectRows(Fonte, each not Text.StartsWith([Name], "public")),
+				    familia = #"Linhas Filtradas"{[Schema="wididata",Item="d_familia"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(familia,{{"codigo", type text}}),
+				    #"Outras Colunas Removidas" = Table.SelectColumns(#"Tipo Alterado",{"linha", "descricao", "codigo"}),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Outras Colunas Removidas",{{"linha", type text}, {"descricao", type text}}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Tipo Alterado1",{{"linha", "Família"}, {"descricao", "Descrição"}, {"codigo", "Código Família"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

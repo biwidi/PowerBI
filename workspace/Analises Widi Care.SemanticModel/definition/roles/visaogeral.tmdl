@@ -1,0 +1,7 @@
+role visaogeral
+	modelPermission: read
+
+	tablePermission dCalendario = [Date] <> Blank()
+
+	annotation PBI_Id = 9ceca5afaf4b4d7d941ca262a8d3f9ee
+

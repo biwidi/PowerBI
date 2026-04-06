@@ -1,0 +1,91 @@
+table dRepresentantes
+	lineageTag: 2365b70d-0fdb-4812-9474-0af5b75f893a
+
+	column codigo
+		dataType: string
+		lineageTag: b1904667-3ee4-4ff8-8238-c9d484c6381f
+		summarizeBy: none
+		sourceColumn: codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	column razao
+		dataType: string
+		lineageTag: f0404cbc-e47f-40ff-a187-45155b70ea06
+		summarizeBy: none
+		sourceColumn: razao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Munincipio
+		dataType: string
+		isHidden
+		lineageTag: b5d587c8-b158-4d23-ba9e-ed7a4902f71b
+		summarizeBy: none
+		sourceColumn: Munincipio
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Estado
+		dataType: string
+		isHidden
+		lineageTag: 434f360c-9b09-4baa-b232-88ee2cdc51b5
+		summarizeBy: none
+		sourceColumn: Estado
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column a3_msblql
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b1b26332-7e46-4477-a0da-2388835fd852
+		summarizeBy: sum
+		sourceColumn: a3_msblql
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vendedor
+		dataType: string
+		lineageTag: b9c00fca-e845-4e57-933a-9f15ea972e44
+		summarizeBy: none
+		sourceColumn: Vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: a62e552d-79ba-490f-99ed-846933163548
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dRepresentantes = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    wididata_d_vendedores = Fonte{[Schema="wididata",Item="d_vendedores"]}[Data],
+				    #"Duplicatas Removidas" = Table.Distinct(wididata_d_vendedores, {"a3_cod"}),
+				    #"Outras Colunas Removidas" = Table.SelectColumns(#"Duplicatas Removidas",{"a3_cod", "a3_nome", "a3_nreduz", "a3_mun", "a3_est", "a3_msblql"}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Outras Colunas Removidas",{{"a3_cod", "codigo"}, {"a3_nome", "razao"}, {"a3_mun", "Munincipio"}, {"a3_est", "Estado"}, {"a3_nreduz", "Vendedor"}}),
+				    #"Coluna Duplicada" = Table.DuplicateColumn(#"Colunas Renomeadas", "codigo", "codigo - Copiar"),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Coluna Duplicada","000","",Replacer.ReplaceText,{"codigo - Copiar"}),
+				    #"Personalização Adicionada" = Table.AddColumn(#"Valor Substituído", "Personalizar", each [#"codigo - Copiar"] &"@" & [#"codigo - Copiar"] & ".com"),
+				    #"Colunas Renomeadas1" = Table.RenameColumns(#"Personalização Adicionada",{{"Personalizar", "email"}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Colunas Renomeadas1",{"codigo - Copiar"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

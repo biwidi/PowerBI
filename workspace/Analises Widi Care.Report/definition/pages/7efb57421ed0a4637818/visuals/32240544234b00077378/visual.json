@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "32240544234b00077378",
+  "position": {
+    "x": 789.73980175672909,
+    "y": 498.85238469947546,
+    "z": 7000,
+    "height": 20.957622865679294,
+    "width": 355.29064108399564,
+    "tabOrder": 0
+  },
+  "visualGroup": {
+    "displayName": "Top 5 Familias",
+    "groupMode": "ScaleMode"
+  }
+}

@@ -1,0 +1,7 @@
+role vendedores
+	modelPermission: read
+
+	tablePermission dRepresentantes = USERPRINCIPALNAME() = [email]
+
+	annotation PBI_Id = 72b1471982624b1e9dc86351741e9210
+

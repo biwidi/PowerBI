@@ -1,0 +1,201 @@
+table dClientes
+	lineageTag: 7c51dd99-75e3-4e71-90a8-8a5299f025b0
+
+	column 'Código Cliente'
+		dataType: string
+		isHidden
+		lineageTag: 67d64fbc-8ef6-46b0-a24d-f4884becd35c
+		summarizeBy: none
+		sourceColumn: Código Cliente
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Loja
+		dataType: string
+		lineageTag: f7f2f8c0-d3a2-421a-a178-a2e0021765fc
+		summarizeBy: none
+		sourceColumn: Loja
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CNPJ
+		dataType: string
+		isHidden
+		lineageTag: 56d5ba45-d5df-4bee-9c25-400c99ef6980
+		summarizeBy: none
+		sourceColumn: CNPJ
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo
+		dataType: string
+		lineageTag: 649ee226-3dcc-45b5-a89d-db9a21062dfa
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cliente
+		dataType: string
+		lineageTag: 57c05ef8-93af-4431-963d-212cf98fde44
+		summarizeBy: none
+		sourceColumn: Cliente
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bairro
+		dataType: string
+		lineageTag: d583bf44-6f13-4172-bd74-6f183c917fea
+		summarizeBy: none
+		sourceColumn: Bairro
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Estado
+		dataType: string
+		lineageTag: 07d88c04-4a8e-4710-a4f2-75b1b0f365ca
+		dataCategory: County
+		summarizeBy: none
+		sourceColumn: Estado
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Minincipio
+		dataType: string
+		lineageTag: db5ae939-a262-464b-bd16-9924bd4bc96f
+		dataCategory: County
+		summarizeBy: none
+		sourceColumn: Minincipio
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cadastro
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6222163a-4fa4-4cb3-af3d-fefc47c211e0
+		summarizeBy: none
+		sourceColumn: Cadastro
+
+		variation Variation
+			isDefault
+			relationship: e82f0ab4-55ed-45d1-9e61-ac8ef4e8fc93
+			defaultHierarchy: LocalDateTable_18c287b0-97ff-4c1b-a749-a3d4c20f99b7.'Hierarquia de datas'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Código Vendedor'
+		dataType: string
+		isHidden
+		lineageTag: 9ab4a3bb-9d24-49f4-a9b5-833d2a628cbd
+		summarizeBy: none
+		sourceColumn: Código Vendedor
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rede
+		dataType: string
+		lineageTag: 7f64b157-f201-4a6b-b81e-ae8e211c8d65
+		summarizeBy: none
+		sourceColumn: Rede
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Chave Cliente'
+		dataType: string
+		isHidden
+		lineageTag: 8f2848ad-0f66-4080-8438-867071691cfd
+		summarizeBy: none
+		sourceColumn: Chave Cliente
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pais
+		dataType: string
+		lineageTag: fbfe1f16-0406-4f51-a918-b185d7f9b8ae
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: Pais
+
+		annotation SummarizationSetBy = Automatic
+
+	column Descrição
+		dataType: string
+		lineageTag: e7163162-c583-47cc-8a5f-adbfb5b27a30
+		summarizeBy: none
+		sourceColumn: Descrição
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Pais Hierarquia'
+		lineageTag: 700f4051-f43b-43df-bfcd-7076679df9dd
+
+		level Pais
+			lineageTag: 12b27cca-1ceb-4a2d-a4bb-367ae6d50944
+			column: Pais
+
+		level Estado
+			lineageTag: 4e85bbab-fca3-4d02-85c1-74db55daad47
+			column: Estado
+
+		level Minincipio
+			lineageTag: 4aeb3ef2-564b-4740-af97-5e8b1695ab34
+			column: Minincipio
+
+	partition dClientes = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source = ```
+				let
+				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
+				    wididata_d_clientes = Fonte{[Schema="wididata",Item="d_clientes"]}[Data],
+				    #"Texto Limpo" = Table.TransformColumns(wididata_d_clientes,{{"a1_cgc", Text.Clean, type text}}),
+				    #"Personalização Adicionada2" = Table.AddColumn(#"Texto Limpo", "chave_cliente", each [a1_cod] & [a1_loja]),
+				    #"Consulta Acrescentada" = Table.Combine({#"Personalização Adicionada2", #"widi apoio_clientes_final (ausentes)"}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Consulta Acrescentada",{"a1_msblql"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Colunas Removidas"),
+				    #"Outras Colunas Removidas" = Table.SelectColumns(#"Duplicatas Removidas",{"a1_cod", "a1_loja", "a1_nome", "a1_bairro", "a1_tipo", "a1_est", "a1_mun", "a1_cgc", "a1_vend",  "a1_dtcad", "a1_xrede", "chave_cliente"}),
+				    #"Personalização Adicionada" = Table.AddColumn(#"Outras Colunas Removidas", "Pais", each "Brasil"),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Personalização Adicionada",{{"a1_cod", "Código Cliente"}, {"a1_loja", "Loja"}, {"a1_nome", "Cliente"}, {"a1_bairro", "Bairro"}, {"a1_tipo", "Tipo"}, {"a1_est", "Estado"}, {"a1_mun", "Minincipio"}, {"a1_cgc", "CNPJ"}, {"a1_vend", "Código Vendedor"}, {"a1_dtcad", "Cadastro"}, {"a1_xrede", "Rede"}, {"chave_cliente", "Chave Cliente"}}),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Colunas Renomeadas", each ([CNPJ] <> null and [CNPJ] <> "00000000000" and [CNPJ] <> "00000000000000")  ),
+				    #"Personalização Adicionada1" = Table.AddColumn(#"Linhas Filtradas", "Descrição", each Text.Middle(Text.PadStart(Text.From([CNPJ]),14,"0"),0,2) & "." & 
+				Text.Middle(Text.PadStart(Text.From([CNPJ]),14,"0"),2,3) & "." & 
+				Text.Middle(Text.PadStart(Text.From([CNPJ]),14,"0"),5,3) & "/" & 
+				Text.Middle(Text.PadStart(Text.From([CNPJ]),14,"0"),8,4) & "-" & 
+				Text.Middle(Text.PadStart(Text.From([CNPJ]),14,"0"),12,2) & 
+				" - " & Text.From([Cliente]))
+				in
+				    #"Personalização Adicionada1"
+				```
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

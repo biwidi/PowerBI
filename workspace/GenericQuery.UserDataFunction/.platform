@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "UserDataFunction",
+    "displayName": "GenericQuery"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0ebb658f-7a26-94c8-47f0-5a7c425f6283"
+  }
+}

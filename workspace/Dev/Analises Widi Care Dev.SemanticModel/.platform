@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Analises Widi Care Dev"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "940baeb1-ad3f-897d-4538-6c3cfe30bbf9"
+  }
+}

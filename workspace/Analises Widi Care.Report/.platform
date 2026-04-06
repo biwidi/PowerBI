@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Analises Widi Care"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c69e7ee1-1fce-ac9e-4ff5-6c1c2257e04a"
+  }
+}

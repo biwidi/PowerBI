@@ -1,0 +1,556 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.2.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY24SU10",
+      "reportVersionAtImport": {
+        "visual": "1.8.96",
+        "report": "2.0.96",
+        "page": "1.3.96"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Widi_Care9084061178572846.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.96",
+        "report": "2.0.96",
+        "page": "1.3.96"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f121319f3d7d79a1bd8e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dFiliais"
+              }
+            },
+            "Property": "Filial"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "dFiliais",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "d"
+                              }
+                            },
+                            "Property": "Filial"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "null"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'SUELYM'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "7201c02a20cde49fb4d6",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dCalendario"
+              }
+            },
+            "Property": "Ano"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "dCalendario",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "d"
+                              }
+                            },
+                            "Property": "Ano"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "null"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'2020'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'2021'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'2022'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "isLockedInViewMode": true,
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "visible": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          },
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "enlightenWaffleChartC94C0BDE416B413A8071A92B5E75A718",
+    "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "ImageCarouselByMAQSoftware1448688110701",
+    "Gantt1448688115699"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY24SU10",
+          "path": "BaseThemes/CY24SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Bot_o_Capa_Focus_svg5778016565690223.svg",
+          "path": "Bot_o_Capa_Focus_svg5778016565690223.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Bot_o_Capa_svg7510742332449045.svg",
+          "path": "Bot_o_Capa_svg7510742332449045.svg",
+          "type": "Image"
+        },
+        {
+          "name": "capa14293613487307588.svg",
+          "path": "capa14293613487307588.svg",
+          "type": "Image"
+        },
+        {
+          "name": "fluent_data-trending-48-regula07504064784719455.svg",
+          "path": "fluent_data-trending-48-regula07504064784719455.svg",
+          "type": "Image"
+        },
+        {
+          "name": "fluent_people-team-16-regular_20081261627080416.svg",
+          "path": "fluent_people-team-16-regular_20081261627080416.svg",
+          "type": "Image"
+        },
+        {
+          "name": "fluent-mdl2_report-add7594446208291478.svg",
+          "path": "fluent-mdl2_report-add7594446208291478.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Frame_8114946617011006058.svg",
+          "path": "Frame_8114946617011006058.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Frame_8116797649639101553.svg",
+          "path": "Frame_8116797649639101553.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Frame_8117070501320528364.svg",
+          "path": "Frame_8117070501320528364.svg",
+          "type": "Image"
+        },
+        {
+          "name": "gis_map-poi5294155730949742.svg",
+          "path": "gis_map-poi5294155730949742.svg",
+          "type": "Image"
+        },
+        {
+          "name": "hugeicons_sale-tag-011773892628992716.png",
+          "path": "hugeicons_sale-tag-011773892628992716.png",
+          "type": "Image"
+        },
+        {
+          "name": "hugeicons_sale-tag-01753208419737639.svg",
+          "path": "hugeicons_sale-tag-01753208419737639.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon__menu__18829727786412804.svg",
+          "path": "icon__menu__18829727786412804.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ICONE_TABELA09174230951488904.svg",
+          "path": "ICONE_TABELA09174230951488904.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ICONE_TABELA3452676319595682.svg",
+          "path": "ICONE_TABELA3452676319595682.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ICONE_TABELA7551758901933031.svg",
+          "path": "ICONE_TABELA7551758901933031.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ICONE_TABELA9362027837124625.svg",
+          "path": "ICONE_TABELA9362027837124625.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ICONE_TABELA9791750344285048.svg",
+          "path": "ICONE_TABELA9791750344285048.svg",
+          "type": "Image"
+        },
+        {
+          "name": "lets-icons_order-duotone33272150400342104.png",
+          "path": "lets-icons_order-duotone33272150400342104.png",
+          "type": "Image"
+        },
+        {
+          "name": "LogoAzul12311876179200221.png",
+          "path": "LogoAzul12311876179200221.png",
+          "type": "Image"
+        },
+        {
+          "name": "material-symbols-light_order-a7612618838665474.svg",
+          "path": "material-symbols-light_order-a7612618838665474.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Opcao2_5008869320317303542.svg",
+          "path": "Opcao2_5008869320317303542.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Opcao2_5040326628668818887.svg",
+          "path": "Opcao2_5040326628668818887.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Opcao22151086067699277.svg",
+          "path": "Opcao22151086067699277.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Opcao234140955530745964.svg",
+          "path": "Opcao234140955530745964.svg",
+          "type": "Image"
+        },
+        {
+          "name": "OpcaoPapelDeParede233671030677888236.svg",
+          "path": "OpcaoPapelDeParede233671030677888236.svg",
+          "type": "Image"
+        },
+        {
+          "name": "OpcaoPapelDeParede24k3117342334169273.svg",
+          "path": "OpcaoPapelDeParede24k3117342334169273.svg",
+          "type": "Image"
+        },
+        {
+          "name": "OpcaoPapelDeParede24k44436479618693037.svg",
+          "path": "OpcaoPapelDeParede24k44436479618693037.svg",
+          "type": "Image"
+        },
+        {
+          "name": "OpcaoPapelDeParede24k8902339448864331.svg",
+          "path": "OpcaoPapelDeParede24k8902339448864331.svg",
+          "type": "Image"
+        },
+        {
+          "name": "oui_filter_128798817619373795.svg",
+          "path": "oui_filter_128798817619373795.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ph_gift-duotone633806939836087.png",
+          "path": "ph_gift-duotone633806939836087.png",
+          "type": "Image"
+        },
+        {
+          "name": "ph_gift-duotone633806939836087027219281191931066.svg",
+          "path": "ph_gift-duotone633806939836087027219281191931066.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ph_invoice-duotone3636107872631593.svg",
+          "path": "ph_invoice-duotone3636107872631593.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Pote_3_XL_Tag8822344455780149.png",
+          "path": "Pote_3_XL_Tag8822344455780149.png",
+          "type": "Image"
+        },
+        {
+          "name": "solar_bill-list-bold-duotone8051186608465261.png",
+          "path": "solar_bill-list-bold-duotone8051186608465261.png",
+          "type": "Image"
+        },
+        {
+          "name": "solar_calculator-bold-duotone12238586317377265.png",
+          "path": "solar_calculator-bold-duotone12238586317377265.png",
+          "type": "Image"
+        },
+        {
+          "name": "solar_calculator-bold-duotone8928401568181087.png",
+          "path": "solar_calculator-bold-duotone8928401568181087.png",
+          "type": "Image"
+        },
+        {
+          "name": "solar_calendar-date-bold-duoto03203114504563975.png",
+          "path": "solar_calendar-date-bold-duoto03203114504563975.png",
+          "type": "Image"
+        },
+        {
+          "name": "solar_card-recive-bold-duotone037124028817712595.png",
+          "path": "solar_card-recive-bold-duotone037124028817712595.png",
+          "type": "Image"
+        },
+        {
+          "name": "solar_card-recive-bold-duotone3011159577388448.svg",
+          "path": "solar_card-recive-bold-duotone3011159577388448.svg",
+          "type": "Image"
+        },
+        {
+          "name": "solar_delivery-bold-duotone28267850497255287.png",
+          "path": "solar_delivery-bold-duotone28267850497255287.png",
+          "type": "Image"
+        },
+        {
+          "name": "solar_eraser-linear_118725568249083557.svg",
+          "path": "solar_eraser-linear_118725568249083557.svg",
+          "type": "Image"
+        },
+        {
+          "name": "solar_graph-new-bold-duotone2925471375281322.png",
+          "path": "solar_graph-new-bold-duotone2925471375281322.png",
+          "type": "Image"
+        },
+        {
+          "name": "solar_wallet-money-bold-duoton9858098109834306.png",
+          "path": "solar_wallet-money-bold-duoton9858098109834306.png",
+          "type": "Image"
+        },
+        {
+          "name": "stash_invoice-light0821708543762455.svg",
+          "path": "stash_invoice-light0821708543762455.svg",
+          "type": "Image"
+        },
+        {
+          "name": "stash_invoice-light5736394051905409.svg",
+          "path": "stash_invoice-light5736394051905409.svg",
+          "type": "Image"
+        },
+        {
+          "name": "stash_invoice-light6092616687913267.svg",
+          "path": "stash_invoice-light6092616687913267.svg",
+          "type": "Image"
+        },
+        {
+          "name": "stash_invoice-light8574607460844423.svg",
+          "path": "stash_invoice-light8574607460844423.svg",
+          "type": "Image"
+        },
+        {
+          "name": "stash_invoice-light9853118799987582.svg",
+          "path": "stash_invoice-light9853118799987582.svg",
+          "type": "Image"
+        },
+        {
+          "name": "stash_user-id-light3628909543022769.svg",
+          "path": "stash_user-id-light3628909543022769.svg",
+          "type": "Image"
+        },
+        {
+          "name": "stash_user-plus-light05455283983010939.svg",
+          "path": "stash_user-plus-light05455283983010939.svg",
+          "type": "Image"
+        },
+        {
+          "name": "uim_briefcase4656082073977619.png",
+          "path": "uim_briefcase4656082073977619.png",
+          "type": "Image"
+        },
+        {
+          "name": "uim_sanitizer-alt9083912578815094.png",
+          "path": "uim_sanitizer-alt9083912578815094.png",
+          "type": "Image"
+        },
+        {
+          "name": "uim_signout91578817736003.png",
+          "path": "uim_signout91578817736003.png",
+          "type": "Image"
+        },
+        {
+          "name": "Widi_Care9084061178572846.json",
+          "path": "Widi_Care9084061178572846.json",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "isPersistentUserStateDisabled": true,
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true,
+    "queryLimitOption": "None",
+    "customMemoryLimit": "1048576",
+    "customTimeoutLimit": "225"
+  },
+  "slowDataSourceSettings": {
+    "isCrossHighlightingDisabled": false,
+    "isSlicerSelectionsButtonEnabled": false,
+    "isFilterSelectionsButtonEnabled": false,
+    "isFieldWellButtonEnabled": false,
+    "isApplyAllButtonEnabled": false
+  }
+}

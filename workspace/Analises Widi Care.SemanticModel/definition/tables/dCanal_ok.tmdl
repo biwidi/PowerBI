@@ -1,0 +1,41 @@
+table dCanal_ok
+	isHidden
+	lineageTag: b08c6c86-9641-41c4-a644-ffe784f04821
+
+	column a1_xcodcan
+		dataType: string
+		isHidden
+		lineageTag: 57cc42c6-1ce5-4842-af5a-3b6198dc1801
+		summarizeBy: none
+		sourceColumn: a1_xcodcan
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column a1_xdescca
+		dataType: string
+		isHidden
+		lineageTag: 39d91420-d04b-432f-a18d-94392d288cb4
+		summarizeBy: none
+		sourceColumn: a1_xdescca
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dCanal_ok = m
+		mode: import
+		queryGroup: 'Tabelas Dimensões'
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("jc7BCsIwDAbgVyk9TdhhnQf1GNtMAmsystaDY+//GmYg1qM5hY+f5N82PxwTfO8X1KlmUAK/9x8fzSfQ/EMXI4ySM2rExlfjDA94EaPrEi6gBTJygfnUUjdLrTCDfCkMRonWonSvlETbq3C0mipHErZa4roncgJHXFAZ2tkw/hs8W1BqUVmdFYxItvl9fwM=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [a1_xcodcan = _t, a1_xdescca = _t])
+				in
+				    Fonte
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

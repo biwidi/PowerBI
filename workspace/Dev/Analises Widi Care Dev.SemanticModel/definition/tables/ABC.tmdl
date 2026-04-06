@@ -1,0 +1,26 @@
+table ABC
+	lineageTag: ffdbf78a-744a-4e5f-a946-7196909eaf30
+
+	calculationGroup
+		precedence: 1
+
+		calculationItem 'item de cálculo' = SELECTEDMEASURE()
+
+	column 'Coluna do grupo de cálculo'
+		dataType: string
+		lineageTag: 68aa386b-5af7-45c7-b957-c2dc9662cd4c
+		summarizeBy: none
+		sourceColumn: Name
+		sortByColumn: Ordinal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordinal
+		dataType: int64
+		formatString: 0
+		lineageTag: d7e09b68-5767-4c86-88c5-2b6e939c436b
+		summarizeBy: sum
+		sourceColumn: Ordinal
+
+		annotation SummarizationSetBy = Automatic
+

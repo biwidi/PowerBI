@@ -1,0 +1,56 @@
+{
+  "name": "Widi Care",
+  "dataColors": [
+    "#185B5B",
+    "#7BD4D3",
+    "#CAB4D9",
+    "#DCF2EE",
+    "#E3DCF2",
+    "#51A666",
+    "#BCB1A7",
+    "#93ABD0"
+  ],
+  "tableAccent": "#262A76",
+  "maximum": "#262A76",
+  "center": "#8E1F20",
+  "minimum": "#F1F1F1",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "transparency": 100
+          }
+        ],
+        "visualHeader": [
+          {
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 100
+          }
+        ]
+      }
+    }
+  },
+  "textClasses": {
+    "callout": {
+      "fontFace": "wf_standard-font, helvetica, arial, sans-serif",
+      "fontSize": 16
+    },
+    "title": {
+      "fontFace": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif"
+    }
+  }
+}

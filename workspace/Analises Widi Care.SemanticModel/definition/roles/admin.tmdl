@@ -1,0 +1,5 @@
+role admin
+	modelPermission: read
+
+	annotation PBI_Id = 4d170d162b7d46fd897376b1d2b522e5
+

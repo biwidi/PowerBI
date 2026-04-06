@@ -1,0 +1,48 @@
+table 'Parametro Ano/Mes'
+	lineageTag: 2b4d0c24-6bad-43e1-bba3-9fe8b6b874c7
+
+	column 'Parametro Ano/Mes'
+		lineageTag: b5494117-b034-4759-8334-f362b1d45e23
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Parametro Ano/Mes Pedido'
+
+		relatedColumnDetails
+			groupByColumn: 'Parametro Ano/Mes Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Parametro Ano/Mes Campos'
+		isHidden
+		lineageTag: 6ef8284c-c247-4b01-8958-3ec0ffcc6eee
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Parametro Ano/Mes Pedido'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Parametro Ano/Mes Pedido'
+		isHidden
+		formatString: 0
+		lineageTag: 8d201bb4-274c-46ac-962e-5b6fe10c21f7
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Parametro Ano/Mes' = calculated
+		mode: import
+		source =
+				{
+				    ("Ano", NAMEOF('dCalendario'[Ano]), 0),
+				    ("Mês", NAMEOF('dCalendario'[Mês - Completo]), 1)
+				}
+
+	annotation PBI_Id = e705c99357ff487ca1ee43d989b10590
+
