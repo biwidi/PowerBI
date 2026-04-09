@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "afab9679dcd306cc1c09",
   "position": {
-    "x": 936.51376146788982,
+    "x": 264.79345489413697,
     "y": 0,
     "z": 8000,
-    "height": 347.88990825688074,
-    "width": 343.84311084925514,
-    "tabOrder": 5000
+    "height": 371.21761858364653,
+    "width": 344.61157766126917,
+    "tabOrder": 3000
   },
   "visualGroup": {
     "displayName": "Segmentacoes Tabela",

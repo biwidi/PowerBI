@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "317769dea42c57517488",
   "position": {
-    "x": 8.8817841970012523E-16,
-    "y": 478.77372496174314,
-    "z": 0,
+    "x": 0,
+    "y": 538.77372496174314,
+    "z": 2750,
     "height": 60.069345518075522,
     "width": 219.84141916409084,
     "tabOrder": 5000
@@ -189,6 +189,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segmentação de Família'"
                 }
               }
             }

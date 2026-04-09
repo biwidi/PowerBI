@@ -556,51 +556,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "e641dc506c7bb359cb3e",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dFiliais"
-              }
-            },
-            "Property": "Filial"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "c0124803532de410db85",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Seta Vendas"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "69f14e8cfedb6040baa4",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Total Vendas"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

@@ -1,13 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "c0bc6c44eeed8a183f18",
   "position": {
-    "x": 3.3303349224910761,
-    "y": 419.05688755724475,
-    "z": 0,
+    "x": 2,
+    "y": 480,
+    "z": 1000,
     "height": 60.74002008170666,
-    "width": 219.25599388237089,
-    "tabOrder": 5000
+    "width": 219.25599388237089
   },
   "visual": {
     "visualType": "slicer",
@@ -228,5 +227,23 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "a6047e29442c112d9f6e"
+  "parentGroupName": "a6047e29442c112d9f6e",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "9c25d26c320efb2f5e9d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dFamilia"
+              }
+            },
+            "Property": "Família"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
 }

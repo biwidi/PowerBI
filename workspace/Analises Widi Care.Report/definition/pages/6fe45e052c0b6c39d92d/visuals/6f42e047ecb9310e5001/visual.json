@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "6f42e047ecb9310e5001",
   "position": {
     "x": 778.71237817893018,
@@ -29,6 +29,21 @@
               "queryRef": "Medidas.Rank Pareto Produto",
               "nativeQueryRef": "#",
               "displayName": "#"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dProdutos"
+                    }
+                  },
+                  "Property": "Código Produto"
+                }
+              },
+              "queryRef": "dProdutos.Código Produto",
+              "nativeQueryRef": "Cód",
+              "displayName": "Cód"
             },
             {
               "field": {

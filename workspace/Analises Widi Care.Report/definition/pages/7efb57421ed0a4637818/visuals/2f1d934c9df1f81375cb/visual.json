@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "2f1d934c9df1f81375cb",
   "position": {
     "x": 0,
     "y": 298.77372496174314,
-    "z": 3500,
+    "z": 5078,
     "height": 60.069345518075522,
     "width": 217.98360435425346,
     "tabOrder": 7000
@@ -208,7 +208,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Filtro Canal'"
+                  "Value": "'Segmentação de Canal'"
                 }
               }
             }

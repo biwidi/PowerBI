@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "477486bb90a020a68c65",
   "position": {
-    "x": 0,
-    "y": 358.77372496174314,
-    "z": 7000,
+    "x": 50,
+    "y": 370,
+    "z": 10000,
     "height": 60.069345518075522,
     "width": 220.46069076736995,
     "tabOrder": 2000

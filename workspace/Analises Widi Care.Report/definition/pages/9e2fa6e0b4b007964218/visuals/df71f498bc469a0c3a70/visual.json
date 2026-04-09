@@ -82,6 +82,22 @@
               "nativeQueryRef": "Produto",
               "active": false,
               "displayName": "Produto"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dProdutos"
+                    }
+                  },
+                  "Property": "Código Produto"
+                }
+              },
+              "queryRef": "dProdutos.Código Produto",
+              "nativeQueryRef": "Cód Produto",
+              "active": false,
+              "displayName": "Cód Produto"
             }
           ],
           "fieldParameters": [
@@ -97,7 +113,7 @@
                 }
               },
               "index": 0,
-              "length": 2
+              "length": 3
             }
           ]
         },

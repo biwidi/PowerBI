@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "d57bb3474d89527b8a10",
   "position": {
-    "x": 953.1765293383271,
-    "y": 1.0227215980024909,
-    "z": 1000,
-    "height": 109.43121098626716,
-    "width": 255.68039950062422,
-    "tabOrder": 10000
+    "x": 873.51149391637989,
+    "y": 0,
+    "z": 10500,
+    "height": 81.195670307455273,
+    "width": 255.64577383931461,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -40,7 +40,7 @@
             "rowCount": {
               "expr": {
                 "Literal": {
-                  "Value": "3L"
+                  "Value": "2L"
                 }
               }
             },
@@ -308,21 +308,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'jan'"
-                              }
-                            }
-                          ],
-                          [
-                            {
-                              "Literal": {
                                 "Value": "'fev'"
-                              }
-                            }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'mar'"
                               }
                             }
                           ]

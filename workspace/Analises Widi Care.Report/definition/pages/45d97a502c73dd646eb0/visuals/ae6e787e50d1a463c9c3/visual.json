@@ -744,51 +744,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "4fbf0a5756a4ecbbae21",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dClientes"
-              }
-            },
-            "Property": "Estado"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "bd8514d38f74dfb98d06",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Total Vendas"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "dcdcd9e2192fb5e7ff8c",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Seta Vendas"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

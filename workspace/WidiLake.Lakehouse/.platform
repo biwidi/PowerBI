@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "WidiLake"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "95c001ca-6e15-85f2-4a5a-d7f6d11b7c71"
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "d713309ed852acc0b307",
   "position": {
     "x": 0,
     "y": 178.77372496174314,
-    "z": 1000,
+    "z": 5312,
     "height": 60.069345518075522,
     "width": 220.46069076736995,
     "tabOrder": 4000
@@ -204,6 +204,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segmentação de Localização'"
                 }
               }
             }

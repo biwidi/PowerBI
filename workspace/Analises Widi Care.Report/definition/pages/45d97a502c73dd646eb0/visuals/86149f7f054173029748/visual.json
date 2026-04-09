@@ -2466,34 +2466,6 @@
         },
         "type": "Categorical",
         "howCreated": "User"
-      },
-      {
-        "name": "302fd7c061f350420cbf",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Total Vendas"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "723756a78432adb428db",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Total Bonificações"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

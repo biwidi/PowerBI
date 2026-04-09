@@ -253,20 +253,6 @@
         },
         "type": "Advanced",
         "howCreated": "User"
-      },
-      {
-        "name": "c41cabcd1355954e532b",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dRepresentantes"
-              }
-            },
-            "Property": "razao"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }

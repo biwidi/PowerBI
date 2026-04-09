@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "6c842cc77480725a45dc",
   "position": {
     "x": 0,
     "y": 238.77372496174314,
-    "z": 3000,
+    "z": 5156,
     "height": 60.069345518075522,
     "width": 217.98360435425346,
     "tabOrder": 0
@@ -189,6 +189,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segmentação de Rede'"
                 }
               }
             }

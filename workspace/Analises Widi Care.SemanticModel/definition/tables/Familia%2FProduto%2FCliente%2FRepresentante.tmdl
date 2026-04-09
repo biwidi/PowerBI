@@ -50,7 +50,8 @@ table Familia/Produto/Cliente/Representante
 				    ("Rede", NAMEOF('dClientes'[Rede]), 5),
 				    ("Canal", NAMEOF('dCanal_ok'[a1_xdescca]), 6),
 				    ("CNPJ", NAMEOF('dClientes'[Descrição]), 7),
-				    ("UF Representante", NAMEOF('dRepresentantes'[Estado]), 8)
+				    ("UF Representante", NAMEOF('dRepresentantes'[Estado]), 8),
+				    ("Cód Produto", NAMEOF('dProdutos'[Código Produto]), 9)
 				
 				}
 

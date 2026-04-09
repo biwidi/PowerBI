@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "b1dba467aa950009ea80",
   "position": {
-    "x": 188.24678057402582,
+    "x": 189.51509813727762,
     "y": 0,
     "z": 2000,
-    "height": 206.97247706422019,
-    "width": 155.59633027522935,
+    "height": 262.247179218053,
+    "width": 155.84361060089216,
     "tabOrder": 0
   },
   "visual": {
@@ -78,6 +78,13 @@
                                 "Value": "'''dProdutos''[Produto]'"
                               }
                             }
+                          ],
+                          [
+                            {
+                              "Literal": {
+                                "Value": "'''dProdutos''[Código Produto]'"
+                              }
+                            }
                           ]
                         ]
                       }
@@ -119,6 +126,17 @@
                                   }
                                 ]
                               }
+                            ],
+                            [
+                              {
+                                "0": [
+                                  {
+                                    "Literal": {
+                                      "Value": "'''dProdutos''[Código Produto]'"
+                                    }
+                                  }
+                                ]
+                              }
                             ]
                           ],
                           "columns": [
@@ -142,6 +160,9 @@
                           },
                           {
                             "0": "Produto"
+                          },
+                          {
+                            "0": "Cód Produto"
                           }
                         ]
                       }

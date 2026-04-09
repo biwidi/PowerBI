@@ -3,11 +3,11 @@
   "name": "a6ff3431b4baa61be567",
   "position": {
     "x": 261.81672908863925,
-    "y": 0,
+    "y": 40.066262793259888,
     "z": 3000,
     "height": 110.45393258426967,
     "width": 456.13383270911362,
-    "tabOrder": 5000
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "advancedSlicerVisual",

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ea43f1040c385ec94c45",
   "position": {
     "x": 148.19665577244061,
@@ -7,7 +7,7 @@
     "z": 1000,
     "height": 358.61953164822648,
     "width": 553.485852498176,
-    "tabOrder": 12018
+    "tabOrder": 5000
   },
   "visualGroup": {
     "displayName": "Segmentacoes Tabela",

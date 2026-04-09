@@ -1,8 +1,8 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "7c0fa50c8c070016e0b2",
   "position": {
-    "x": 106,
+    "x": 106.00000000000001,
     "y": 58.773724961743142,
     "z": 6250,
     "height": 59,
@@ -181,6 +181,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segmentação de Dia'"
                 }
               }
             }

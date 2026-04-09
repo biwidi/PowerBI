@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "3d00b249e7795b2e7564",
   "position": {
     "x": 0,
-    "y": 59.704359129601052,
-    "z": 6000,
+    "y": 59.704359129601045,
+    "z": 6375,
     "height": 59.8548442091932,
     "width": 113.0591501729205,
     "tabOrder": 3000
@@ -245,6 +245,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segmentação de Data'"
                 }
               }
             }

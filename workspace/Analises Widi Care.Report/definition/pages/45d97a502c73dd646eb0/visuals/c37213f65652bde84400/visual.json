@@ -231,23 +231,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "64d549a08be2e71a8162",
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "5901c12fe68f7e7cfdee",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dFamilia"
-              }
-            },
-            "Property": "Família"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
-  }
+  "parentGroupName": "64d549a08be2e71a8162"
 }

@@ -1,11 +1,11 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "fabba268894714d82565",
   "position": {
     "x": 50,
     "y": 11.226275038256858,
     "z": 1000,
-    "height": 538.84307047981861,
+    "height": 589.07735623940209,
     "width": 220.46069076736995,
     "tabOrder": 3000
   },

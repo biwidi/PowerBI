@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "d017bbe74c0b7d8531a2",
   "position": {
     "x": 0,
     "y": 0,
-    "z": 1000,
+    "z": 2000,
     "height": 720,
     "width": 1280,
     "tabOrder": 3000
@@ -114,7 +114,7 @@
             "bookmark": {
               "expr": {
                 "Literal": {
-                  "Value": "'e38e98c55b1a952610ad'"
+                  "Value": "'6220d6c84550de7f8110'"
                 }
               }
             }
@@ -124,6 +124,6 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "isHidden": true,
+  "parentGroupName": "0fb59bff8d5b02d22a02",
   "howCreated": "InsertVisualButton"
 }

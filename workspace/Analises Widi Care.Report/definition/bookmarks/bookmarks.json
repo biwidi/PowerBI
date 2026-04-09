@@ -118,6 +118,22 @@
         "51861887c4e43df5aefb",
         "046e5f2ca39635a3fcec"
       ]
+    },
+    {
+      "name": "7bfce20434b904a03158",
+      "displayName": "Crescimento Vendas",
+      "children": [
+        "6220d6c84550de7f8110",
+        "d4c6116270ea8f4860f9"
+      ]
+    },
+    {
+      "name": "24c54fdb03f11ce928d6",
+      "displayName": "Indicadores",
+      "children": [
+        "dfda3bf7c29d0de36193",
+        "d0f051d45826cd7a83e9"
+      ]
     }
   ]
 }

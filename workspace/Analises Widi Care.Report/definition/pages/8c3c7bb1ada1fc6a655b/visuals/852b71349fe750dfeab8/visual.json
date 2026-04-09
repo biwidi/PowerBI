@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "852b71349fe750dfeab8",
   "position": {
     "x": 66.882882882882882,
@@ -56,6 +56,20 @@
               },
               "queryRef": "dFamilia.Família",
               "nativeQueryRef": "Família"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dProdutos"
+                    }
+                  },
+                  "Property": "Código Produto"
+                }
+              },
+              "queryRef": "dProdutos.Código Produto",
+              "nativeQueryRef": "Código Produto"
             },
             {
               "field": {

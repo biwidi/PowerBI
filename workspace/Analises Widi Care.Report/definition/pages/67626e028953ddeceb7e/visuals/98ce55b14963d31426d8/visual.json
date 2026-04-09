@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "98ce55b14963d31426d8",
   "position": {
     "x": 62.795208214489442,
@@ -7,7 +7,7 @@
     "z": 3000,
     "height": 541.061038220194,
     "width": 1209.9030233884769,
-    "tabOrder": 6000
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -58,6 +58,21 @@
               },
               "queryRef": "dProdutos.Produto",
               "nativeQueryRef": "Produto",
+              "active": false
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dProdutos"
+                    }
+                  },
+                  "Property": "Código Produto"
+                }
+              },
+              "queryRef": "dProdutos.Código Produto",
+              "nativeQueryRef": "Código Produto",
               "active": false
             }
           ]
@@ -250,6 +265,12 @@
             ],
             "isCollapsed": true,
             "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dProdutos.Código Produto"
+            ],
+            "isCollapsed": true
           }
         ],
         "root": {
@@ -268,6 +289,16 @@
                     {
                       "Literal": {
                         "Value": "'023689'"
+                      }
+                    }
+                  ],
+                  "isToggled": true
+                },
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'030095'"
                       }
                     }
                   ],

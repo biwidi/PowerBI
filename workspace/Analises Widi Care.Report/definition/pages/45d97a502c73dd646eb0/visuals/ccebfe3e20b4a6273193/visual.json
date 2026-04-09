@@ -851,20 +851,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "d72c297c4f190fc350ab",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Total Vendas"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

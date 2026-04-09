@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "1bdc962537b7b27d27c9",
   "position": {
     "x": 0,
@@ -219,7 +219,7 @@
             "bookmark": {
               "expr": {
                 "Literal": {
-                  "Value": "'27c2cbd99254e01241a2'"
+                  "Value": "'d0f051d45826cd7a83e9'"
                 }
               }
             },

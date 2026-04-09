@@ -7,7 +7,7 @@
     "z": 8500,
     "height": 60.303631277658944,
     "width": 219.93089054205026,
-    "tabOrder": 12003
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "slicer",
@@ -249,20 +249,6 @@
         },
         "type": "Advanced",
         "howCreated": "User"
-      },
-      {
-        "name": "b0bac0817b855206fa18",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dRepresentantes"
-              }
-            },
-            "Property": "regional"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }

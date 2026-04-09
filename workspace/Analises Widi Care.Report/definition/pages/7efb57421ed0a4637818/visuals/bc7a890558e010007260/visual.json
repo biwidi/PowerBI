@@ -4,7 +4,7 @@
   "position": {
     "x": 0,
     "y": 118.77372496174314,
-    "z": 2000,
+    "z": 5625,
     "height": 60,
     "width": 220,
     "tabOrder": 9000
@@ -244,6 +244,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segmentação de Filial'"
                 }
               }
             }

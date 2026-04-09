@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "f5fedba9ff8ae9b0e0c7",
   "position": {
     "x": 0,
@@ -7,7 +7,7 @@
     "z": 7000,
     "height": 383.91529538038503,
     "width": 57.464286729925213,
-    "tabOrder": 1000
+    "tabOrder": 0
   },
   "visualGroup": {
     "displayName": "Ícones Lateral",
