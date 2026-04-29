@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "a614f4a40ba2b355a6f1",
   "position": {
     "x": 56.796114641415016,
@@ -300,7 +300,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'mai'"
+                                "Value": "'abr'"
                               }
                             }
                           ]

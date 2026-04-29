@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.0.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
   "displayName": "Comercial | CLEAR",
   "name": "85486f491041cc4ecb3d",
   "options": {
@@ -9,14 +9,15 @@
       "2c500d935d8634acd366",
       "64d549a08be2e71a8162",
       "1585a2bfc8044d4e00d9",
+      "1dad478fae6a56b4e5a6",
       "2a194f9ea47be6605489",
       "30b9268704718b53c088",
       "3b841023710749b9e40e",
       "57107b1b2a38e8199e90",
       "7f996865b41c791744e5",
       "876f337350616e005aa0",
-      "8f1aa4c0b0716204758d",
       "a155c1eb27a3c229acc7",
+      "a94e986dd33021776d55",
       "c37213f65652bde84400",
       "f143e43c09c367d48d04"
     ],
@@ -145,13 +146,6 @@
                                 "Value": "null"
                               }
                             }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'SUELYM'"
-                              }
-                            }
                           ]
                         ]
                       }
@@ -237,7 +231,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "427c35d1aebbdf245e92",
+                  "name": "4f482f7a00ab1435c15e",
                   "type": "Advanced",
                   "expression": {
                     "Column": {
@@ -282,6 +276,76 @@
                         }
                       },
                       "Property": "Dia"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "1dad478fae6a56b4e5a6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "bdca363cf8fa14b7ac71",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Medidas"
+                        }
+                      },
+                      "Property": "TemDadosFatos"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "be048551348903012d89",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dRepresentantes"
+                        }
+                      },
+                      "Property": "regional"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dRepresentantes"
+                        }
+                      },
+                      "Property": "regional"
                     }
                   }
                 ]
@@ -417,7 +481,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "5d060000e65b701d63df",
+                  "name": "82bf061e07da98628b9e",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -472,7 +536,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "eb9406c5c4ebcacb4a8a",
+                  "name": "df7648a0a9db0c737319",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -487,7 +551,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "6ca456f7b704613b25fa",
+                  "name": "33cfcd439a1c7c8ea517",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -548,7 +612,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "36f834550c9c26dde124",
+                  "name": "1f1f9adbd33494e3be09",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -621,21 +685,6 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "13675b4e85f9008e0262",
-                  "type": "Categorical",
-                  "expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "dClientes"
-                        }
-                      },
-                      "Property": "Cliente"
-                    }
-                  },
-                  "howCreated": 0
-                },
-                {
                   "name": "1d776872f25a3bbc90fc",
                   "type": "Advanced",
                   "expression": {
@@ -649,6 +698,21 @@
                     }
                   },
                   "howCreated": 1
+                },
+                {
+                  "name": "d60436f31149377930a6",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dClientes"
+                        }
+                      },
+                      "Property": "Cliente"
+                    }
+                  },
+                  "howCreated": 0
                 }
               ]
             },
@@ -706,7 +770,7 @@
                   "howCreated": 1
                 },
                 {
-                  "name": "90ae77dbc6a159660046",
+                  "name": "f53967210971d3450b6b",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -721,7 +785,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "0e6a2976dafd72cfa94f",
+                  "name": "24d30bf43d4c9a64023e",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -761,21 +825,6 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "f27f4bf88d218fc4c208",
-                  "type": "Categorical",
-                  "expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "dRepresentantes"
-                        }
-                      },
-                      "Property": "razao"
-                    }
-                  },
-                  "howCreated": 0
-                },
-                {
                   "name": "bdca363cf8fa14b7ac71",
                   "type": "Advanced",
                   "expression": {
@@ -789,6 +838,21 @@
                     }
                   },
                   "howCreated": 1
+                },
+                {
+                  "name": "2cb3d0d5e99dce7e2846",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dRepresentantes"
+                        }
+                      },
+                      "Property": "razao"
+                    }
+                  },
+                  "howCreated": 0
                 }
               ]
             },
@@ -831,7 +895,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "e89a6f1e45b3e8b11945",
+                  "name": "cd419890481740080cb9",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -846,7 +910,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "846fe1d22cfb7749e331",
+                  "name": "d53e6b34cb6851442256",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -861,7 +925,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "94cc1f5689f5aeec0b83",
+                  "name": "e893baa241490059eddb",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -896,11 +960,17 @@
               }
             }
           },
+          "9c237ce07d623a73bddd": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
           "9d32ef31274399eb319c": {
             "filters": {
               "byExpr": [
                 {
-                  "name": "f704903496cb7b2dd215",
+                  "name": "f38874d8e5ce7824c178",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -915,7 +985,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "b5b8043119f560a6a695",
+                  "name": "7b54c986a0845580bdb9",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -930,7 +1000,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "a0b821e2653efc0ea353",
+                  "name": "d448e11e09c0ba277380",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -970,7 +1040,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "86c246da4db09cf0cd5b",
+                  "name": "a5bcae2770744b75e6c0",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -1027,11 +1097,156 @@
               "objects": {}
             }
           },
+          "a94e986dd33021776d55": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "b1745cfbd1a33631f6aa",
+                  "type": "Categorical",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "d",
+                        "Entity": "dCalendario",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "d"
+                                        }
+                                      },
+                                      "Property": "Ano"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "'2027'"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dCalendario"
+                        }
+                      },
+                      "Property": "Ano"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "d",
+                                "Entity": "dCalendario",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "In": {
+                                    "Expressions": [
+                                      {
+                                        "Column": {
+                                          "Expression": {
+                                            "SourceRef": {
+                                              "Source": "d"
+                                            }
+                                          },
+                                          "Property": "Ano"
+                                        }
+                                      }
+                                    ],
+                                    "Values": [
+                                      [
+                                        {
+                                          "Literal": {
+                                            "Value": "'2026'"
+                                          }
+                                        }
+                                      ]
+                                    ]
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dCalendario"
+                        }
+                      },
+                      "Property": "Ano"
+                    }
+                  }
+                ]
+              }
+            }
+          },
           "ae6e787e50d1a463c9c3": {
             "filters": {
               "byExpr": [
                 {
-                  "name": "2411ccd1c257d48e7245",
+                  "name": "922f07848574da06866e",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -1046,7 +1261,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "cd9e717845b42cfcc073",
+                  "name": "10961b6e301e32561930",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -1061,7 +1276,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "362dae9d8edf337818d8",
+                  "name": "d56c32fa107d97e4dcc7",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -1134,7 +1349,7 @@
                   "howCreated": 1
                 },
                 {
-                  "name": "a776f33d18e948f6c5a9",
+                  "name": "4215a359a20d2282c6e4",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -1149,7 +1364,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "14df1f50732075e2093f",
+                  "name": "9e06cf672a59c435ae7c",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -1164,7 +1379,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "be9c837a51d951bddb74",
+                  "name": "93a14b9a907360757070",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -1203,7 +1418,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "26cfafd37d65ddf0e39d",
+                  "name": "2d4491d068517a48dea3",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -1390,7 +1605,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "e27c69521e0c7a978af3",
+                  "name": "089baf6221d1cdc218a9",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -1456,7 +1671,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "477b0a17daf04effe179",
+                  "name": "91c3a76e87e74ee04ee2",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -1471,7 +1686,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "67b12935846bf3b9ca57",
+                  "name": "2baa07c735e0270a0d0b",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {

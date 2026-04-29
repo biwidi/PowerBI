@@ -56,48 +56,32 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dFamilia"
+                      "Entity": "dClientes"
                     }
                   },
-                  "Property": "Família"
+                  "Property": "Cliente"
                 }
               },
-              "queryRef": "dFamilia.Família",
-              "nativeQueryRef": "Família",
+              "queryRef": "dClientes.Cliente",
+              "nativeQueryRef": "Cliente",
               "active": true,
-              "displayName": "Família"
+              "displayName": "Cliente"
             },
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dProdutos"
+                      "Entity": "dClientes"
                     }
                   },
-                  "Property": "Produto"
+                  "Property": "Descrição"
                 }
               },
-              "queryRef": "dProdutos.Produto",
-              "nativeQueryRef": "Produto",
+              "queryRef": "dClientes.Descrição",
+              "nativeQueryRef": "CNPJ",
               "active": false,
-              "displayName": "Produto"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dProdutos"
-                    }
-                  },
-                  "Property": "Código Produto"
-                }
-              },
-              "queryRef": "dProdutos.Código Produto",
-              "nativeQueryRef": "Cód Produto",
-              "active": false,
-              "displayName": "Cód Produto"
+              "displayName": "CNPJ"
             }
           ],
           "fieldParameters": [
@@ -113,7 +97,7 @@
                 }
               },
               "index": 0,
-              "length": 3
+              "length": 2
             }
           ]
         },
@@ -283,51 +267,6 @@
               "queryRef": "Medidas.Preço Médio (SPLY)",
               "nativeQueryRef": "Preço Médio Anterior",
               "displayName": "Preço Médio Anterior"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas"
-                    }
-                  },
-                  "Property": "N Clientes"
-                }
-              },
-              "queryRef": "Medidas.N Clientes",
-              "nativeQueryRef": "Nº Clientes",
-              "displayName": "Nº Clientes"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas"
-                    }
-                  },
-                  "Property": "Nº de Familias"
-                }
-              },
-              "queryRef": "Medidas.Nº de Familias",
-              "nativeQueryRef": "Nº Familias",
-              "displayName": "Nº Familias"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas"
-                    }
-                  },
-                  "Property": "Nº Produtos"
-                }
-              },
-              "queryRef": "Medidas.Nº Produtos",
-              "nativeQueryRef": "Nº Produtos",
-              "displayName": "Nº Produtos"
             }
           ],
           "fieldParameters": [
@@ -343,7 +282,7 @@
                 }
               },
               "index": 0,
-              "length": 14
+              "length": 11
             }
           ]
         }
@@ -1180,7 +1119,6 @@
           }
         },
         "type": "Categorical",
-        "howCreated": "User",
         "isLockedInViewMode": true,
         "objects": {
           "general": [

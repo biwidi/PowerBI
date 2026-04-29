@@ -141,27 +141,6 @@
                                 "Value": "'''Medidas''[Preço Médio (SPLY)]'"
                               }
                             }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'''Medidas''[N Clientes]'"
-                              }
-                            }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'''Medidas''[Nº de Familias]'"
-                              }
-                            }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'''Medidas''[Nº Produtos]'"
-                              }
-                            }
                           ]
                         ]
                       }
@@ -302,39 +281,6 @@
                                   }
                                 ]
                               }
-                            ],
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'''Medidas''[N Clientes]'"
-                                    }
-                                  }
-                                ]
-                              }
-                            ],
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'''Medidas''[Nº de Familias]'"
-                                    }
-                                  }
-                                ]
-                              }
-                            ],
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'''Medidas''[Nº Produtos]'"
-                                    }
-                                  }
-                                ]
-                              }
                             ]
                           ],
                           "columns": [
@@ -385,15 +331,6 @@
                           },
                           {
                             "0": "Preço Médio Anterior"
-                          },
-                          {
-                            "0": "Nº Clientes"
-                          },
-                          {
-                            "0": "Nº Familias"
-                          },
-                          {
-                            "0": "Nº Produtos"
                           }
                         ]
                       }

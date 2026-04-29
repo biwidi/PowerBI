@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "b1dba467aa950009ea80",
   "position": {
     "x": 189.51509813727762,
@@ -68,21 +68,14 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''dFamilia''[Família]'"
+                                "Value": "'''dClientes''[Cliente]'"
                               }
                             }
                           ],
                           [
                             {
                               "Literal": {
-                                "Value": "'''dProdutos''[Produto]'"
-                              }
-                            }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'''dProdutos''[Código Produto]'"
+                                "Value": "'''dClientes''[Descrição]'"
                               }
                             }
                           ]
@@ -110,7 +103,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''dFamilia''[Família]'"
+                                      "Value": "'''dClientes''[Cliente]'"
                                     }
                                   }
                                 ]
@@ -121,18 +114,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''dProdutos''[Produto]'"
-                                    }
-                                  }
-                                ]
-                              }
-                            ],
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'''dProdutos''[Código Produto]'"
+                                      "Value": "'''dClientes''[Descrição]'"
                                     }
                                   }
                                 ]
@@ -156,13 +138,10 @@
                         },
                         "valueMap": [
                           {
-                            "0": "Família"
+                            "0": "Cliente"
                           },
                           {
-                            "0": "Produto"
-                          },
-                          {
-                            "0": "Cód Produto"
+                            "0": "CNPJ"
                           }
                         ]
                       }
