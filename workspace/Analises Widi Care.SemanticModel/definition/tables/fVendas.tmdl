@@ -453,6 +453,14 @@ table fVendas
 
 		annotation SummarizationSetBy = Automatic
 
+	column b1_tipo
+		dataType: string
+		lineageTag: 4d541c71-20a5-4628-a3f9-dfd6d8ee2829
+		summarizeBy: none
+		sourceColumn: b1_tipo
+
+		annotation SummarizationSetBy = Automatic
+
 	partition fVendas = m
 		mode: import
 		queryGroup: 'Tabelas Fato'
@@ -460,9 +468,10 @@ table fVendas
 				let
 				    Fonte = PostgreSQL.Database(ip_banco & ":5434", "airflow"),
 				    wididata_f_vendas = Fonte{[Schema="wididata",Item="fvendas"]}[Data],
-				    #"Personalização Adicionada" = Table.AddColumn(wididata_f_vendas, "tabela_de_origem", each "FVENDAS API"),
+				    #"- deletadas - canceladas" = Table.SelectRows(wididata_f_vendas, each ([existe_em_deletadas] = false) and ([existe_em_canceladas] = false)),
+				    #"Personalização Adicionada" = Table.AddColumn(#"- deletadas - canceladas", "tabela_de_origem", each "FVENDAS API"),
 				    #"+ Consulta - fVendas Legado" = Table.Combine({#"Personalização Adicionada", #"fVendas Legado"}),
-				    #"Outras Colunas Removidas" = Table.SelectColumns(#"+ Consulta - fVendas Legado",{"f2_filial", "f2_cond", "f2_doc", "f2_serie", "f2_client", "f2_loja", "f2_emissao", "f2_vend1", "f2_est", "f2_volume1", "f2_desccab", "f2_descont", "f2_dautnfe", "d2_item", "d2_local", "d2_cod", "d2_tipo", "d2_quant", "d2_prunit", "d2_cf", "d2_descon", "d2_qtdedev", "d2_valdev", "d2_comis1", "d2_valicm", "d2_valimp1", "d2_pedido", "d2_itempv", "d2_valipi", "d2_ipi", "d2_grupo", "d2_total", "tabela_de_origem"}),
+				    #"Outras Colunas Removidas" = Table.SelectColumns(#"+ Consulta - fVendas Legado",{"f2_filial", "f2_cond", "f2_doc", "f2_serie", "f2_client", "f2_loja", "f2_emissao", "f2_vend1", "f2_est", "f2_volume1", "f2_desccab", "f2_descont", "f2_dautnfe", "d2_item", "d2_local", "d2_cod", "d2_tipo", "d2_quant", "d2_prunit", "d2_cf", "d2_descon", "d2_qtdedev", "d2_valdev", "d2_comis1", "d2_valicm", "d2_valimp1", "d2_pedido", "d2_itempv", "d2_valipi", "d2_ipi", "d2_grupo", "d2_total", "b1_tipo", "tabela_de_origem"}),
 				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Outras Colunas Removidas",{{"d2_item", type text}, {"f2_filial", type text}, {"f2_cond", type text}, {"f2_doc", type text}, {"f2_serie", type text}, {"f2_client", type text}, {"f2_loja", type text}, {"d2_local", type text}, {"d2_cod", type text}, {"d2_tipo", type text}, {"d2_cf", type text}, {"d2_pedido", type text}, {"d2_itempv", type text}, {"d2_grupo", type text}}),
 				    #"+ Coluna - chave_cliente" = Table.AddColumn(#"Tipo Alterado", "chave_cli", each Text.From( [f2_client]) & Text.From( [f2_loja]), type text),
 				    #"Colunas Renomeadas" = Table.RenameColumns(#"+ Coluna - chave_cliente",{{"f2_filial", "Código Filial"}, {"f2_cond", "Código Condição de Pagamento"}, {"f2_doc", "Código Documento"}, {"f2_client", "Código Cliente"}, {"f2_loja", "Código Loja"}, {"f2_dautnfe", "Emissão"}, {"f2_vend1", "Código Vendedor"}, {"f2_volume1", "Volume"}, {"f2_descont", "Desconto"}, {"d2_cf", "CFOP"}, {"d2_cod", "Código Produto"}, {"d2_total", "Total"}, {"f2_serie", "Série Nota Fiscal"}, {"d2_pedido", "Código Pedido"}, {"d2_item", "Linha da Nota Fiscal"}, {"d2_comis1", "% Comissão"}, {"d2_local", "Código Armazém"}, {"d2_quant", "Quantidade"}, {"d2_prunit", "Preço Tabela"}}),
